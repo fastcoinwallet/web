@@ -1,0 +1,2 @@
+import{a as l}from"./sdk-ce1c3c49.js";import{g as r,aa as i,x as u,w as p,a4 as m}from"./main-da93a96f.js";const y=()=>{const o=r(),e=i(),a=u.useTranslate(),{state:{wallet:t},dispatch:n}=p(),c=l.useCallback(async()=>{await t?.cancel().catch(s=>{console.error(s),e({title:a("common.error"),description:s?.message??a("common.somethingWentWrong"),status:"error",isClosable:!0})})},[e,a,t]);return async()=>{o("/",{replace:!0}),n({type:m.SET_INITIAL_ROUTE,payload:""}),await c()}};export{y as u};
+//# sourceMappingURL=useKeepKeyCancel-a65c462e.js.map

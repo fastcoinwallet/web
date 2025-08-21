@@ -1,2 +1,0 @@
-import{u as y,s as T}from"./state-8cd13b27.js";import{ig as n}from"./main-f4418a03.js";const A=({wallet:s,accountId:r,assetId:e,opportunityId:m,accountMetadata:o,getPosition:i,select:u,enabled:h=!0})=>y({queryKey:["thorchainFromAddress",r,e,m],queryFn:r&&s&&o&&e&&h?()=>n({accountId:r,assetId:e,opportunityId:m,getPosition:i,accountMetadata:o,wallet:s}):T,staleTime:0,gcTime:0,select:u});export{A as u};
-//# sourceMappingURL=useThorchainFromAddress-84944cfc.js.map
