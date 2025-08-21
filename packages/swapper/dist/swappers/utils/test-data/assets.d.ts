@@ -1,0 +1,17 @@
+import type { Asset } from '@shapeshiftoss/types';
+export declare const BTC: Asset;
+export declare const WETH: Asset;
+export declare const FOX_MAINNET: Asset;
+export declare const FOX_GNOSIS: Asset;
+export declare const FOX_ARBITRUM: Asset;
+export declare const WBTC: Asset;
+export declare const ETH: Asset;
+export declare const USDC_MAINNET: Asset;
+export declare const USDC_GNOSIS: Asset;
+export declare const ETH_ARBITRUM: Asset;
+export declare const USDC_ARBITRUM: Asset;
+export declare const AVAX: Asset;
+export declare const OPTIMISM: Asset;
+export declare const BSC: Asset;
+export declare const XDAI: Asset;
+export declare const RUNE: Asset;

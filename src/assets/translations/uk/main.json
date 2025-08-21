@@ -1,0 +1,3047 @@
+{
+  "common": {
+    "amount": "Кількість",
+    "ascending": "По зростаючій",
+    "descending": "По спадаючій",
+    "free": "Безкоштовно",
+    "trade": "Обмін",
+    "trades": "Угоди",
+    "lpDeposit": "LP депозит",
+    "lpDeposits": "Депозити LP",
+    "back": "Назад",
+    "and": "і",
+    "balance": "Баланс",
+    "next": "Далі",
+    "edit": "Редагувати",
+    "error": "Помилка",
+    "show": "Показати",
+    "account": "Акаунт",
+    "address": "Адрес",
+    "noThanks": "Ні, дякую.",
+    "done": "Готово",
+    "cancel": "Відмінити",
+    "close": "Закрити",
+    "closed": "Закрити.",
+    "loadMore": "Читати далі",
+    "saveChanges": "Зберегти зміни",
+    "new": "Новий",
+    "continue": "Продовжити",
+    "reward": "Винагорода",
+    "claimable": "Доступна",
+    "comingSoon": "Незабаром ...",
+    "approve": "Схвалити",
+    "reset": "Сброс",
+    "confirm": "Підтвердити",
+    "seeDetails": "Переглянути деталі",
+    "activity": "Активність",
+    "reject": "Відхилити",
+    "goBack": "Повернутись назад",
+    "connected": "Підключений",
+    "allocation": "Розподіл",
+    "trendingTokens": "Трендові токени",
+    "value": "Вартість",
+    "created": "Створений %{date}",
+    "noResultsFound": "Нічого не знайдено.",
+    "noResultsBody": "За запитом  %{searchQuery} нічого не знайдено. Спробуйте новий пошук.",
+    "insufficientFunds": "Недостатньо коштів",
+    "insufficientFundsForTrade": "Недостатньо коштів для торгівлі",
+    "insufficientAllowance": "Недостатня сума дозволу",
+    "estimatedGas": "Розрахункова оплата за Gas ",
+    "relayerGasFee": "Комісія за передачу ",
+    "insufficientAmountForGas": "Недостатньо %{assetSymbol}.%{chainSymbol} , щоб покрити газ",
+    "invalidAddress": "Невірна адреса",
+    "deposit": "Депозит",
+    "withdraw": "Вивести",
+    "withdrawal": "Виведення коштів",
+    "claim": "Claim",
+    "withdrawAndClaim": "Зняти та Підтвердити",
+    "overview": "Огляд",
+    "getStarted": "Розпочати роботу",
+    "connectWallet": "Підключити гаманець",
+    "pairing": "Спарити",
+    "connectWalletToGetStartedWith": "Підключіть гаманець, щоб почати роботу з %{feature}",
+    "connectedWallet": "Підключений гаманець",
+    "walletActions": "Дії з гаманцем",
+    "connectedWalletSettings": "Налаштування гаманця",
+    "noWallet": "Немає підключеного гаманця",
+    "darkMode": "Темний режим",
+    "darkTheme": "Темна тема",
+    "rename": "Перейменувати",
+    "forget": "Забули?",
+    "pending": "Розглядається",
+    "incomplete": "Не завершено",
+    "available": "Доступно",
+    "or": "або",
+    "somethingWentWrong": "Щось пішло не так.",
+    "somethingWentWrongBody": "Щось пішло не так.",
+    "accountError": "Тимчасово не вдається отримати дані для наступних мереж:",
+    "accountTxHistoryError": "Тимчасово не вдається отримати історію транзакцій для наступних акаунтів:",
+    "degradedState": "Додаток знаходиться в неробочому стані",
+    "degradedTransactionHistory": "Історія транзакцій погано збереглася",
+    "degradedInfo": "Не вдалося отримати дані для деяких рахунків.",
+    "success": "Успішно",
+    "happySuccess": "Успіх!",
+    "retry": "Спробувати ще раз",
+    "retryQuestion": "Спробувати ще раз?",
+    "transactionFailed": "Транзакція не вдалася",
+    "transactionFailedBody": "Транзакція не вдалася",
+    "safeProposalQueued": "SAFE пропозиція в черзі. Підписано %{currentConfirmations} з %{confirmationsRequired}.",
+    "safeProposalExecuted": "Пропозиція SAFE виконана.",
+    "submitFeedback": "Залишити відгук",
+    "send": "Надіслати",
+    "receive": "Отримати",
+    "privacy": "Політика конфіденційності",
+    "terms": "Умови обслуговування",
+    "days": "Днів",
+    "clear": "Очистити.",
+    "copy": "Зрозуміло.",
+    "copied": "Скопійовано в буфер обміну.",
+    "copyFailed": "Не вдалося скопіювати в буфер обміну",
+    "copyFailedDescription": "Скопіюйте, будь ласка, вручну",
+    "viewAsset": "Перегляд активу",
+    "settings": "Налаштування",
+    "joinDiscord": "Приєднатися до Discord",
+    "legalDated": "Датовано: Січень 2022 року",
+    "approveOnWallet": "Схвалити в гаманці",
+    "confirmOnWallet": "Підтвердити в гаманці",
+    "login": "Вхід",
+    "verify": "Верифікація",
+    "notRobot": "Я не робот",
+    "skip": "Пропустити",
+    "generalError": "Виникла помилка",
+    "showDetails": "Показати деталі",
+    "hideDetails": "Приховати деталі",
+    "walletSupportsETHOnly": "Лише Ethereum",
+    "loadingText": "Завантаження...",
+    "txId": "Tx ID",
+    "selectAsset": "Оберіть актив",
+    "switchNetwork": "Переключити мережу",
+    "selectNetwork": "Оберіть мережу",
+    "unsupportedNetwork": "Непідтримувана мережа",
+    "unsupportedWallet": "Непідтримуваний гаманець",
+    "chartUnavailable": "Дані балансу тимчасово недоступні для  %{unavailableAssetNames}.",
+    "search": "Пошук",
+    "searchAsset": "Пошук активу",
+    "searchNameOrAddress": "Пошук за назвою або адресою",
+    "enterAmount": "Ввести суму",
+    "enterAddress": "Введіть адресу",
+    "pageNotFound": "Сторінку, яку ви шукаєте, не вдається знайти",
+    "buySell": "Купити/продати",
+    "all": "Всі",
+    "viewAll": "Переглянути всі",
+    "slippage": "Прослизання",
+    "feesPlusSlippage": "Комісії + прослизання",
+    "best": "Найкраща",
+    "gasFee": "Плата за газ",
+    "approvalFee": "Плата за затвердження",
+    "allowanceResetFee": "Встановлення плати за скидання газу",
+    "consolidationFee": "Комісія за консолідацію",
+    "fees": "Комісії",
+    "alternative": "Альтернатива",
+    "validator": " %{name} Валідатор",
+    "needAsset": "Отримати %{asset}?",
+    "buyNow": "Купити зараз",
+    "manage": "Управління",
+    "view": "Вигляд",
+    "viewOnly": "Лише перегляд",
+    "selectedAccount": "Обраний акаунт",
+    "allChains": "Всі мережі",
+    "wallet": "Гаманець",
+    "action": "Дія",
+    "feedbackAndSupport": "Зворотній зв'язок та підтримка",
+    "getSupport": "Отримати підтримку",
+    "viewMyWallet": "Огляд мого гаманця",
+    "submitFeatureRequest": "Подати запит на функціонал",
+    "learnMore": "Дізнатись більше",
+    "showAll": "Показати більше",
+    "showLess": "Показати менше",
+    "showMore": "Показати більше",
+    "yourBalance": "Ваш баланс",
+    "signTransaction": "Підписати транзакцію",
+    "active": "Активні",
+    "halted": "Зупинено.",
+    "full": "Заповнений",
+    "disabled": "З обмеженими можливостями",
+    "staged": "Стадійні",
+    "poolHalted": "Пул зупинено",
+    "chainHalted": "Мережа зупинилася",
+    "poolDisabled": "Пул відключений",
+    "prices": "Ціни",
+    "symmetric": "Симетричний",
+    "asymmetric": "Асиметричний (%{assetSymbol})",
+    "import": "Імпорт",
+    "accountsLoading": "Завантаження акаунтів",
+    "noAccounts": "Немає акаунтів для вибраних фільтрів.",
+    "sortBy": "Сортувати за",
+    "orderBy": "Замовлення за",
+    "filterBy": "Фільтрувати за",
+    "filterAndSort": "Фільтр і сортування",
+    "carousel": {
+      "next": "Далі",
+      "prev": "Попередній",
+      "back": "Назад",
+      "dot": "Dot"
+    },
+    "table": {
+      "nextPage": "Наступна сторінка",
+      "prevPage": "Попередня сторінка",
+      "sortedAsc": "Відсортовано за зростанням",
+      "sortedDesc": "Відсортовано за спаданням",
+      "expandRow": "Розгорнути рядок"
+    },
+    "featureDisabled": "Ця функція тимчасово вимкнена.",
+    "yes": "Так",
+    "activeAccount": "Активний акаунт",
+    "update": "Оновлення",
+    "apy": "APY",
+    "tbd": "TBD",
+    "installed": "Встановлено",
+    "others": "Інші\n",
+    "hardwareWallets": "Апаратні гаманці",
+    "dustAmount": "Кількість Dust ",
+    "marketDataUnavailable": "Ринкові дані недоступні для %{asset}",
+    "streaming": "Стрімінг",
+    "dca": "DCA",
+    "boost": "Буст"
+  },
+  "consentBanner": {
+    "body": "Наш dApp використовує анонімне відстеження кліків для аналізу продуктивності та покращення вашого досвіду. Використовуючи app.fastwallet.network, ви погоджуєтеся на наше відстеження. Відвідати %{privateLink} якщо ви не хочете, щоб вас відстежували анонімно. Дивіться нашу %{privacyPolicyLink} для більш детальної інформації.",
+    "cta": "Зрозуміло."
+  },
+  "errorPage": {
+    "title": "Упс!",
+    "body": "Щось пішло не так.",
+    "cta": "Спробуйте ще раз"
+  },
+  "buyPage": {
+    "title": "Купити криптовалюту <span>за секунду</span>",
+    "body": "Використовуйте кредитну картку, дебетову картку або банківський рахунок. Купуйте Bitcoin, Ethereum, USDT, USDC або інші популярні криптовалюти. Доступно без KYC.",
+    "disclaimer": "*Ви також можете продати криптовалюту безпосередньо за готівку на свій банківський рахунок.",
+    "ctaTitle": "Ви також можете використовувати Fast Wallet з усіма топовими гаманцями для торгівлі, отримання доходу та <span>відстежувати свою крипту по %{chainCount} мережам</span>",
+    "availableAssets": "Доступні активи"
+  },
+  "updateToast": {
+    "body": "Доступне оновлення додатку!",
+    "cta": "Перезавантажити додаток",
+    "keepKey": {
+      "title": "Доступне оновлення KeepKey",
+      "newUpdateAvailable": "Доступне нове оновлення KeepKey.",
+      "downloadCta": "Завантажити оновлення",
+      "updateRequiredForFeature": "Дане оновлення необхідне для підтримки %{feature}"
+    }
+  },
+  "multiCurrency": {
+    "toast": {
+      "title": "Помилка при завантаженні даних для %{symbol}",
+      "description": "Вашу валюту було переведено в USD"
+    }
+  },
+  "dashboard": {
+    "portfolio": {
+      "rainbowChart": "🌈 Радуга",
+      "totalChart": "💰 Загалом",
+      "addAsset": "Додати актив",
+      "myAssets": "Мої активи",
+      "asset": "Актив",
+      "portfolioBalance": "Баланс портфеля",
+      "balance": "Залишок",
+      "price": "Ціна",
+      "value": "Вартість",
+      "apy": "APY",
+      "priceChange": "Динаміка цін",
+      "allocation": "Розподіл",
+      "marketCap": "Ринкова капіталізація",
+      "volume": "Обсяг",
+      "sparkLine": "Sparkline",
+      "myCrypto": "Моя криптовалюта",
+      "empty": {
+        "title": "Кожна подорож починається з першого кроку",
+        "body": "Відправте собі трохи криптовалюти, щоб почати.",
+        "cta": "Додати криптовалюту"
+      },
+      "stakedInfo": "Ви не можете відправити або обміняти суму, яка знаходиться у стейкінгу"
+    },
+    "recentTransactions": {
+      "recentTransactions": "Останні транзакції"
+    },
+    "tradeCard": {
+      "trade": "Обмін",
+      "bridge": "Міст",
+      "earn": "Заробити"
+    }
+  },
+  "fiatRamps": {
+    "routeTitle": "Купити або продати",
+    "routeTitleForGem": "Gem on Ramp",
+    "title": "Купити або продати криптовалюту",
+    "titleMessage": "Ви можете %{action} %{asset} за допомогою:",
+    "banxa": "Banxa",
+    "mtPelerin": "Mt Pelerin",
+    "onRamper": "OnRamper",
+    "coinbase": "Coinbase",
+    "comingSoon": "Незабаром ...",
+    "buy": "Купити",
+    "sell": "Продати",
+    "asset": "Актив",
+    "assetToBuy": "Оберіть актив для купівлі",
+    "selectAnAssetToBuy": "Оберіть актив для купівлі",
+    "selectBody": "Вибирайте зі зростаючого переліку криптовалют.",
+    "assetToSell": "Виберіть актив для продажу",
+    "selectAnAssetToSell": "Виберіть актив для продажу",
+    "fundsTo": "Кошти будуть надіслані на ",
+    "fundsFrom": "Кошти будуть надіслані від",
+    "headerLabel": "Купити / продати криптовалюту",
+    "insufficientCryptoAmountToSell": "Мінімальна сума для продажу $%{amount}",
+    "usOnly": "Тільки для США",
+    "noKYC": "БЕЗ KYC",
+    "nonUS": "НЕ США",
+    "buyWith": "Купити за ",
+    "sellFor": "Продати за",
+    "availableProviders": "Доступні постачальники",
+    "noProvidersAvailable": "Постачальники відсутні",
+    "noProvidersBody": "Схоже, у нас поки що немає постачальників для цього активу.",
+    "notSupported": "%{asset} не підтримується %{wallet}"
+  },
+  "connectWalletPage": {
+    "shapeshift": "Fast Wallet",
+    "welcomeBack": "З поверненням!",
+    "welcomeToShapeShift": "Вітаємо у Fast Wallet",
+    "mobileWelcomeBody": "Створіть новий гаманець або додайте існуючий, щоб легко розпочати роботу.",
+    "mobileSelectBody": "Виберіть будь-який з ваших збережених гаманців нижче або створіть чи імпортуйте новий гаманець.",
+    "createANewWallet": "Створіть новий гаманець",
+    "importExisting": "Імпорт існуючого гаманця",
+    "createOrImport": "Створити або імпортувати гаманець",
+    "viewSavedWallets": "Переглянути збережені гаманці",
+    "footerOne": "Продовжуючи, ви погоджуєтеся з",
+    "terms": "Умовами",
+    "privacyPolicy": "Політики конфіденційності"
+  },
+  "connectWallet": {
+    "menu": {
+      "triggerButton": "Під'єднати гаманець",
+      "switchWallet": "Змінити Гаманець",
+      "disconnect": "Від'єднати",
+      "disconnected": "(Від'єднано)",
+      "connecting": "З'єднуємо..."
+    }
+  },
+  "defi": {
+    "modals": {
+      "learnMore": {
+        "next": "Далі",
+        "close": "Закрити",
+        "headers": {
+          "aboutStakingRewards": "Про винагороди за стейкінг",
+          "unstaking": "Відстейкайте свій %{assetName}",
+          "risks": "Чи існують ризики?"
+        },
+        "bodies": {
+          "rateFluctuationInfo": "Ставка %{assetName} ви заробляєте, річний відсоток доходу (APR), як правило, коливається в діапазоні від 7% до 20%.",
+          "amountStakingInfo": "Ви можете стейкати будь-яку кількість %{assetName}, і вони одразу ж почнуть заробляти винагороду.",
+          "withdrawInfo": "Ви можете зняти свої винагороди в будь-який час, для цього потрібно буде сплатити невелику комісію за газ, приблизно $0.01.",
+          "unbondingInfo": "Коли ви знімаєте токени, вони залишаються заблокованими протягом %{unbondingDays} днів, протягом яких вони не будуть заробляти винагороди. Після завершення %{unbondingDays} днів, %{assetName} повернеться на ваш Основний гаманець.",
+          "slashingInfo": "Стейкінг здійснюється через валідатора. Це трапляється неймовірно рідко, але якщо валідатор, за допомогою якого ви зробили стейкінг, дасть збій, пропустивши через себе помилкові або некоректні транзакції, ви можете втратити частину своїх активів.",
+          "partnerInfo": "Ми зменшили цей ризик, співпрацюючи з надійними валідаторами, які мають безпечну, надійну та перевірену інфраструктуру."
+        },
+        "userProtectionInfo": "*Дохідність є приблизною і коливається в залежності від ринкових умов.",
+        "cta": {
+          "startStaking": "Розпочати Стейкінг",
+          "learnMore": "Дізнатися більше"
+        }
+      },
+      "getStarted": {
+        "header": "Стейкайте свій %{assetName}, щоб заробляти",
+        "body": "Стейкінг — це процес зберігання коштів у криптовалютному гаманці для підтримки роботи мережі блокчейн, натомість власники отримують винагороду за свій внесок.",
+        "userProtectionInfo": "*Дохідність є приблизною і коливається в залежності від ринкових умов.",
+        "cta": {
+          "startStaking": "Розпочати Стейкінг",
+          "learnMore": "Дізнатися більше"
+        }
+      },
+      "cosmosOverview": {
+        "rewards": "Зароблені вами винагороди будуть нараховуватися автоматично.",
+        "cta": "Розпочати Стейкінг",
+        "learnMore": "Дізнатися більше",
+        "withdrawals": "Зняти зі стейкінгу",
+        "emptyWithdraws": "Тут відображатимуться запити, що очікують на розблокування.",
+        "availableDate": "доступно %{date}"
+      },
+      "foxyOverview": {
+        "header": "Внесіть FOX, щоб отримати FOXy для заробітку",
+        "body": "FOXy - це токен, що прив'язаний до ціни FOX. FOX використовується для роботи з різними протоколами DeFi, щоб отримати максимальну прибутковість.",
+        "rewards": "Зароблені вами винагороди будуть нараховуватися автоматично.",
+        "cta": "Внесіть FOX зараз",
+        "foxyBalance": "Баланс FOXy ",
+        "withdrawals": "Виведення",
+        "emptyWithdraws": "Тут відображаються очікувані або активні зняття коштів.",
+        "availableDate": "доступно %{date}",
+        "disabledTitle": "Депозити FOXy відключені"
+      },
+      "foxFarmingOverview": {
+        "header": "Внесіть LP токени ETH-FOX у %{opportunity}, щоб заробити",
+        "body": "Схвалюйте та стейкайте свої токени ліквідності, щоб отримати бонусні винагороди FOX.",
+        "rewards": "Зароблені вами винагороди будуть нараховуватися автоматично.",
+        "cta": "Внесіть LP токени ETH-FOX зараз",
+        "foxFarmingBalance": "Баланс LP токенів ETH-FOX ",
+        "withdrawals": "Виведення",
+        "emptyWithdraws": "Тут відображаються очікувані або активні виведення.",
+        "availableDate": "доступно %{date}"
+      },
+      "overview": {
+        "underlyingTokens": "Основні токени",
+        "underlyingToken": "Базовий токен",
+        "availableRewards": "Доступні винагороди",
+        "about": "Про",
+        "tvl": "TVL",
+        "apy": "APY",
+        "noWithdrawals": "Ви не маєте жодних коштів, які можна було б вивести."
+      },
+      "claim": {
+        "rewardDepositInfo": "Ваші винагороди будуть зараховані на ваш основний гаманець.",
+        "title": "Отримати винагороди за стейкінг",
+        "confirmAndClaim": "Підтвердити та Отримати",
+        "rewardAmount": "Розмір винагороди",
+        "claimingRewards": "Отримання винагороди",
+        "claimAmount": "Забрати Суму",
+        "claimToAddress": "Забрати на ",
+        "confirmClaim": "Підтвердити виведення",
+        "claimNow": "Вивести зараз",
+        "claimYour": "Отримайте свою %{opportunity}"
+      },
+      "saversVaults": {
+        "description": "Отримуйте дохід від вашого %{asset} через Сховища заощаджень THORChain. Час блокування відсутній, а винагороди накопичуються автоматично. Прибутковість THORChain складається з комісійних за свопи та винагороди за блокчейн. Одностороння дохідність обмежена половиною двосторонньої дохідності постачальників ліквідності.",
+        "runePoolDescription": "RUNEPool дозволяє вам заробляти більше %{asset}, об'єднуючи свій %{asset} з іншими. Вам не потрібно обирати конкретні пули, всі беруть участь у загальній продуктивності.",
+        "runePoolOverviewDescription": "RUNEPool оптимізує використання RUNE, розміщуючи його в усіх пулах ліквідності THORChain з підтримкою пулів. Об'єднуючи RUNE в цих пулах, учасники заробляють комбінований APY, але наражаються на ризик сукупних непостійних втрат. Замість того, щоб обирати окремі пули, користувачі отримують вигоду від загальної ефективності, ефективно інвестуючи в індекс RUNE і всі активи THORChain з підтримкою пулів. RUNEPool оптимізує використання RUNE, вкладаючи його в усі пули ліквідності з підтримкою пулів в THORChain. Об'єднуючи RUNE в цих пулах, учасники заробляють комбінований APY, але наражаються на ризик сукупних непостійних втрат. Замість того, щоб обирати окремі пули, користувачі отримують вигоду від загальної ефективності, ефективно інвестуючи в індекс RUNE і всі активи THORChain з підтримкою POL. Це спрощує забезпечення ліквідності та знижує індивідуальний ризик.",
+        "vaultCap": "Капіталізація Сховища",
+        "vaultCapTooltip": "Поточна максимальна місткість цього сховища",
+        "haltedDepositTitle": "Вклади тимчасово зупинені.",
+        "disabledDepositTitle": "Депозити тимчасово не працюють.",
+        "haltedWithdrawTitle": "Виведення коштів тимчасово призупинено.",
+        "disabledWithdrawTitle": "Виведення коштів тимчасово відключено.",
+        "withdrawLockedTitle": "Ви повинні дочекатися %{timeHuman}, щоб вивести кошти.",
+        "haltedDescription": "Будь ласка, напишіть у твіттері @THORChain, щоб підняти наш рівень!",
+        "protocolFee": "Плата за протокол",
+        "fee": "Комісія",
+        "dustAmount": "Сума Dust",
+        "dustAmountTooltip": "Крихітна кількість dust необхідна для ідентифікації вашої адреси, і буде зарезервована для подальшого використання, коли ви захочете здійснити зняття коштів",
+        "sendDustBody": "Вам потрібно відправити трохи dust на цю адресу, щоб мати можливість вилучити кошти.",
+        "sendDust": "Надіслати Dust",
+        "addressToSendTo": "Адреса, на яку надсилати",
+        "introducingSaversVaults": "Представляємо Сховища заощаджень",
+        "introducingRunePool": "Представляємо RUNEPool",
+        "risksBody": {
+          "vaults": "Подивіться на <link>цю статтю</link> щодо ризиків, пов'язаних з використанням ощадних сховищ.",
+          "runePool": "Подивіться на <link>цю статтю</link> за ризики, пов'язані з RUNEPool."
+        },
+        "understand": "Я розумію",
+        "days": "%{amount} днів",
+        "day": "%{amount} день",
+        "timeToBreakEven": {
+          "title": "Час для виходу на беззбитковість",
+          "tooltip": "Орієнтовний час для покриття депозитних комісій та отримання прибутку."
+        },
+        "cannotDepositWhilePendingTx": "Неможливо внести депозит, доки триває обробка транзакцій",
+        "cannotWithdrawWhilePendingTx": "Неможливо вивести кошти, доки триває обробка транзакцій",
+        "dangerousWithdrawWarning": "Комісія THORchain може призвести до повної втрати виведених коштів. Щоб уникнути цієї проблеми, розгляньте можливість виведення більшої суми.",
+        "agreeRunePool": "Я розумію, що RUNEPool має мінімальний 30-денний термін блокування і підвищений ризик непостійних втрат."
+      }
+    },
+    "memoNote": {
+      "title": "Будь ласка, не редагуйте мемо транзакції",
+      "body": "Транзакції, що походять з Fast Wallet, допомагають підтримувати DAO."
+    },
+    "amountToStake": "Розмір Стейкінгу",
+    "amountToUnstake": "Сума зняття зі стейкінгу",
+    "confirmDetails": "Підтвердити деталі",
+    "broadcastingTransaction": "Broadcasting Transaction",
+    "transactionComplete": "Транзакція завершена",
+    "transactionFailed": "Транзакція не вдалася",
+    "notEnoughFundsInReserve": "Недостатньо коштів у ліквідних резервних контрактах",
+    "validator": "Валідатор",
+    "validatorMoniker": "%{moniker} Валідатор",
+    "stakedAmount": "Розмір стейкінгу",
+    "unstakeFrom": "Вивести з",
+    "underlyingAsset": "Базовий актив",
+    "gasFee": "Комісія за Gas",
+    "provider": "Постачальник",
+    "currentTvl": "Поточний TVL",
+    "unbondInfoItWillTake": "Поки ваші токени перебувають у стейкінгу, ви не зможете їх перевести або витратити. Для цього потрібно %{unbondingDays} днів, щоб розблокувати їх після того, як ви їх знімете.",
+    "unbondInfoItWillTakeShort": "Це займе %{unbondingDays} днів, щоб розблокувати ваші токени",
+    "confirmAndBroadcast": "Підтвердити та Відправити",
+    "signAndBroadcast": "Підписати та Відправити",
+    "averageApr": "Середній APR",
+    "estimatedYearlyRewards": "Орієнтовна річна винагорода",
+    "staked": "Застейкано",
+    "amountStaked": "Розмір стейкінгу",
+    "assetStaking": "%{assetName} Стейкінг",
+    "stake": "Стейкінг",
+    "version": "Версія",
+    "unstake": "Зняти зі стейкінгу",
+    "stakeAsset": "Стейкати %{assetSymbol}",
+    "unstakeAsset": "Зняти зі стейкінгу %{assetSymbol}",
+    "claimAsset": "Отримати винагороди за стейкінг",
+    "claim": "Отримати",
+    "rewards": "Винагороди",
+    "unstaking": "Зняти зі стейкінгу",
+    "available": "Доступно %{unbondingEnd}",
+    "earn": "Заробити",
+    "asset": "Актив",
+    "category": "Категорія",
+    "tvl": "TVL",
+    "type": "Тип",
+    "apy": "APY",
+    "apr": "APR",
+    "ended": "Закінчено",
+    "balance": "Баланс",
+    "startEarning": "Почати заробляти",
+    "eligibleOpportunities": "Доступні можливості",
+    "defiBody": "Дослідіть зростаючий всесвіт можливостей DeFi.",
+    "netWorth": "Чиста вартість",
+    "loadingAccounts": "Завантажено %{portfolioAccountsLoaded} акаунтів",
+    "walletBalance": "Залишок у гаманці",
+    "earnBalance": "Заробити на балансі",
+    "rewardsBalance": "Баланс винагород",
+    "earnBody": "Отримуйте пасивний дохід, стейкаючи свої активи або вклавши їх у DeFi-стратегію.",
+    "noAccountsOpportunities": "У вас немає акаунтів для цього активу, тому можливості стейкінгу наразі недоступні.",
+    "clickHereToEarn": "Натисніть тут, щоб заробити %{apr} APR*, фармлячи токени пулу ліквідності ETH-FOX",
+    "overview": "Огляд",
+    "myPositions": "Мої позиції",
+    "myPositionsBody": "Список ваших поточних активних позицій в DeFi.",
+    "viewAllPositions": "Переглянути всі позиції",
+    "liquidityPools": "Пули ліквідності",
+    "liquidityLockupWarning": "Існує період блокування %{time}. Під час блокування ви не можете отримати доступ до своєї ліквідності.",
+    "liquidityLocked": "Ліквідність заблокована (%{time})",
+    "stakingVaults": "Стейкінг та Сховища",
+    "farming": "Фармінг",
+    "totalEarningBalance": "Загальний баланс заробітку",
+    "stakingBalance": "Баланс стейкінгу",
+    "farmingBalance": "Баланс фармінгу",
+    "liquidityPoolBalance": "Баланс пулу ліквідності",
+    "poolValue": "Вартість пулу",
+    "yearn": "Yearn Finance",
+    "totalValue": "Загальна вартість",
+    "claimableRewards": "Винагороди, які можна отримати",
+    "stakingPosition": "Позиція в стейкінгу",
+    "liquidityPool": "Пул ліквідності",
+    "noActivePositions": "Немає активних позицій",
+    "emptyEarn": "Тут з'являтимуться можливості для заробітку.",
+    "empty": {
+      "farming": {
+        "body": "Наразі ви нічого не фармите.",
+        "cta": "Переглянути можливості"
+      },
+      "stakingVaults": {
+        "body": "Дізнайтеся про можливості заробляти відсотки на своїх криптоактивах.",
+        "cta": "Переглянути можливості"
+      },
+      "pools": {
+        "body": "Ви не вносили кошти до жодного пулу ліквідності.",
+        "cta": "Переглянути можливості"
+      }
+    },
+    "viewOnChain": "Подивитись на ланцюжку",
+    "steps": {
+      "deposit": {
+        "info": {
+          "title": "Інформація про вклад",
+          "description": "Введіть суму %{asset} яку ви бажаєте внести."
+        }
+      },
+      "withdraw": {
+        "info": {
+          "title": "Інформація про виведення коштів",
+          "description": "Введіть суму %{asset} яку ви хотіли б вивести.",
+          "yieldyDescription": "Введіть суму %{asset} яку ви бажаєте вивести. Наступні виведення коштів будуть об'єднані й обнулять час виведення.",
+          "farmingExpiredDescription": "Цей контракт з фармінгу закінчився. Ви повинні зняти весь свій баланс.",
+          "rewardsInfo": "Винагороди, які ви отримаєте"
+        }
+      },
+      "claim": {
+        "info": {
+          "title": "Інформація про отримання",
+          "description": "Вивести нараховані фармінг токени"
+        }
+      },
+      "approve": {
+        "title": "Схвалити"
+      },
+      "confirm": {
+        "title": "Підтвердити"
+      },
+      "status": {
+        "title": "Статус"
+      }
+    }
+  },
+  "staking": {
+    "staking": "Стейкінг",
+    "itWillTake": "Це займе",
+    "toUnlock": "щоб розблокувати %{assetSymbol} після того, як ви знімете стейкінг. Винагороду за стейкінг потрібно буде виводити окремо.",
+    "assetStakingBalance": "%{assetSymbol} Баланс Стейкінгу"
+  },
+  "navBar": {
+    "history": "Історія",
+    "thorchain": "THORChain",
+    "fox": "fox",
+    "home": "Головна",
+    "myWallet": "Мій гаманець",
+    "dashboard": "Інформаційна панель",
+    "dashboardShort": "Звіт",
+    "assets": "Активи",
+    "assetDetails": "Інформація про активи",
+    "accounts": "Акаунти",
+    "accountAsset": "Активи на рахунку",
+    "accountDetails": "Реквізити рахунку",
+    "defi": "DeFi",
+    "openMenu": "Відкрити меню",
+    "closeNav": "Закрити навігацію",
+    "openNotif": "Відкрити сповіщення",
+    "transactionHistory": "Історія транзакцій",
+    "overview": "Огляд",
+    "transactions": "Транзакції",
+    "pendingTransactions": "Транзакції в очікуванні",
+    "tradeHistory": "Історія торгівлі",
+    "foxToken": "Можливості FOX",
+    "dApps": "dApps",
+    "featureFlags": "Feature Flags",
+    "clickToConnect": "Натисніть, щоб під'єднати гаманець",
+    "wallet": "Гаманець",
+    "explore": "Дослідити",
+    "rewards": "Нагороди",
+    "trade": "Обмін/Міст",
+    "market": "Ринок",
+    "limitOrder": "Лімітні ордери",
+    "claims": "Клейми",
+    "tradeShort": "Обмін",
+    "buyCrypto": "Купити / продати криптовалюту",
+    "buyCryptoShort": "Купити/продати",
+    "lending": "Кредитування",
+    "pools": "Пули",
+    "rFOX": "rFOX",
+    "tcy": "TCY",
+    "foxEcosystem": "Екосистема FOX",
+    "markets": "Ринки",
+    "actionMenu": {
+      "send": {
+        "title": "Надіслати",
+        "body": "Надіслати криптовалюту"
+      },
+      "receive": {
+        "title": "Отримати",
+        "body": "Отримати криптовалюту"
+      },
+      "trade": {
+        "title": "Торгівля або міст",
+        "body": "Торгуйте або переводьте свої криптовалюти"
+      },
+      "buy": {
+        "title": "Купити або продати",
+        "body": "Купуйте або продавайте криптовалюту за допомогою кредитної картки"
+      },
+      "qrcode": {
+        "title": "Відскануйте QR-код",
+        "body": "Легке сканування для надсилання або отримання криптовалюти"
+      }
+    }
+  },
+  "transactionRow": {
+    "send": "Надіслано",
+    "receive": "Отримано",
+    "common": "Транзакція",
+    "moreDetails": "Детальніше",
+    "date": "Дата",
+    "txid": "ID транзакції",
+    "fee": "Комісія",
+    "status": "Статус",
+    "confirmed": "Підтверджено",
+    "pending": "Розглядається",
+    "failed": "Не вдалася",
+    "network": "Мережа",
+    "blockHeight": "Висота блоку",
+    "to": "До",
+    "from": "Від",
+    "trade": "Обмін",
+    "swap": "Обмін",
+    "amount": "Сума",
+    "for": "за",
+    "emptyMessage": "Тут з'являться ваші транзакції %{status}.",
+    "parser": {
+      "arbitrumBridge": {
+        "outboundTransfer": "Ініційовано виведення коштів",
+        "outboundTransferDeposit": "Депозит ініційовано",
+        "withdrawEth": "Виведення коштів Ініційовано",
+        "submitRetryable": "Отримано депозит",
+        "createRetryableTicket": "Депозит ініційовано",
+        "finalizeInboundTransferDeposit": "Депозит отримано",
+        "depositEth": "Депозит ініційовано",
+        "executeTransaction": "Клейм"
+      },
+      "rfox": {
+        "stake": "Стейкінг",
+        "withdraw": "Зняти",
+        "unstakeRequest": "Запит на зняття з стейкінгу",
+        "setRuneAddress": "Встановити адресу для RUNE",
+        "reward": "Розподіл винагороди"
+      },
+      "tcy": {
+        "stake": "Стейкінг",
+        "withdraw": "Зняти",
+        "unstakeRequest": "Відстейкати запит",
+        "setRuneAddress": "Встановити адресу RUN",
+        "reward": "Розподіл винагород"
+      },
+      "weth": {
+        "deposit": "Вклад",
+        "approve": "Схвалити",
+        "approveSymbol": "Схвалити %{symbol}",
+        "revoke": "Скасувати",
+        "revokeSymbol": "Відкликати дозвіл %{symbol} ",
+        "amountUnavailable": "Недоступно",
+        "withdraw": "Вивести",
+        "receive": "Отримати"
+      },
+      "yearn": {
+        "deposit": "Вклад",
+        "approve": "Затвердити",
+        "approveSymbol": "Схвалити %{symbol}",
+        "revoke": "Відкликати",
+        "revokeSymbol": "Відкликати дозвіл %{symbol} ",
+        "infinite": "Нескінченно ∞",
+        "amountUnavailable": "Недоступно",
+        "withdraw": "Вивести",
+        "receive": "Отримати"
+      },
+      "uniV2": {
+        "addLiquidityETH": "Додати ліквідність",
+        "stake": "Стейк",
+        "exit": "Зняти зі стейку",
+        "removeLiquidityETH": "Вилучити ліквідність"
+      },
+      "thorchain": {
+        "deposit": "Внести",
+        "depositRefund": "Повернення депозиту",
+        "depositRefundNative": "Депозит + Повернення",
+        "loanOpen": "Кредит відкритий",
+        "loanOpenOut": "Отримана позика",
+        "loanOpenRefund": "Повернення відкритого кредиту",
+        "loanRepayment": "Погашення кредиту",
+        "loanRepaymentOut": "Отримане забезпечення за кредитом",
+        "loanRepaymentRefund": "Повернення коштів для погашення кредиту",
+        "loanRepaymentRefundNative": "Погашення кредиту + повернення коштів",
+        "out": "Отримано вихідних даних",
+        "refund": "Повернення коштів",
+        "stake": "Стейкінг",
+        "swapOut": "Обмін прийнято",
+        "swap": "Обмін",
+        "swapRefund": "Відшкодування за обмін",
+        "unstake": "Зняти з стейкінгу",
+        "withdraw": "Запит на виведення коштів",
+        "withdrawNative": "Вивести",
+        "withdrawOut": "Надійшло виведення коштів"
+      },
+      "mayachain": {
+        "out": "Вихідні отримані",
+        "refund": "Повернення коштів",
+        "swapOut": "Обмін отримано",
+        "swap": "Торгівля",
+        "swapRefund": "Повернення коштів за обмін"
+      },
+      "foxy": {
+        "stake": "Стейк",
+        "unstake": "Зняти зі стейкінгу",
+        "instantUnstake": "Миттєве розблокування",
+        "claimWithdraw": "Підтвердити зняття"
+      },
+      "erc20": {
+        "approve": "Схвалити",
+        "approveSymbol": "Схвалити %{symbol}",
+        "revoke": "Відкликати",
+        "revokeSymbol": "Відкликати дозвіл %{symbol} ",
+        "infinite": "Нескінченно ∞",
+        "amountUnavailable": "Недоступно"
+      },
+      "bep20": {
+        "approve": "Схвалити",
+        "approveSymbol": "Схвалити %{symbol}",
+        "revoke": "Відкликати",
+        "revokeSymbol": "Відкликати дозвіл %{symbol} ",
+        "infinite": "Нескінченно ∞",
+        "amountUnavailable": "Недоступно"
+      },
+      "staking": {
+        "delegate": "Делегувати",
+        "begin_unbonding": "Зняти делегування",
+        "begin_redelegate": "Переделегувати",
+        "withdraw_delegator_reward": "Отримати Винагороду"
+      },
+      "ibc": {
+        "transfer": "Надіслано",
+        "recv_packet": "Отримано"
+      },
+      "lp": {
+        "deposit": "Додати ліквідність",
+        "withdraw": "Вилучити ліквідність",
+        "join_pool": "Приєднатися до пулу",
+        "exit_pool": "Вихід з пулу"
+      }
+    }
+  },
+  "bridge": {
+    "nativeAssetWarning": "Переконайтеся, що у вас є %{destinationSymbol} у вашому акаунті %{destinationChainName}, він знадобиться вам для транзакцій",
+    "confirm": "Підтвердити Переведення",
+    "selectChain": "Виберіть ланцюжок",
+    "selectAsset": "Виберіть актив",
+    "startBridge": "Почати Переведення",
+    "confirmBridge": "Підтвердити Переведення",
+    "preview": "Попередній перегляд Переведення",
+    "transferring": "Переведення",
+    "transferComplete": "Переказ завершено",
+    "bridgeAnother": "Перевести ще один актив",
+    "feeExceedsSend": "Комісія перевищує суму відправлення",
+    "receiveAddress": "Адреса отримання",
+    "route": "Маршрут",
+    "waitTimeLabel": "Приблизний час очікування",
+    "waitTimeValue": "~5-10 хвилин",
+    "noSupportedAssets": "Підтримуваних активів у портфелі немає.",
+    "arbitrum": {
+      "description": "Перевести через Арбитрум",
+      "waitWarning": "Нативний міст Arbitrum є більш захищеним, але може зайняти до тижня на перевод.",
+      "waitCta": "Я розумію, що пройде ~7 днів, перш ніж я зможу отримати кошти у мережі Ethereum",
+      "claimCta": "Я розумію, що після отримання коштів мені доведеться відправити ще одну транзакцію з комісією",
+      "success": {
+        "tradeSuccess": "Ініційовано переказ",
+        "withdrawComplete": "Успішно ініційовано переказ %{symbol} до %{chainName}."
+      }
+    },
+    "claim": "Клейм",
+    "claimReceiveAddress": "Адреса для отримання клейму",
+    "claimPending": "Чекаємо на вашу заяву про",
+    "claimSuccess": "Ви успішно подали заяву",
+    "claimFailed": "Помилка при спробі заявити",
+    "availableClaims": "Доступні",
+    "noAvailableClaims": "Немає клейму",
+    "pendingClaims": "На розгляді",
+    "noPendingClaims": "Претензії не розглядаються",
+    "availableIn": "Доступно в %{time}",
+    "confirmAndClaim": "Підтвердити та заявити",
+    "viewClaims": "Переглянути заяви",
+    "viewClaimStatus": "Переглянути статус заявки",
+    "availableClaimsNotification": "Ви перевели вашу заявку!"
+  },
+  "trade": {
+    "trade": "Торгівля",
+    "resetAllowance": "Скидання дозволу ",
+    "allowance": "Посібник",
+    "verifyAddresses": "Підтвердити адреси",
+    "assetAddress": "%{asset} адреса",
+    "verifyAsset": "Підтвердити %{asset}",
+    "verifyAddressMessage": "Переконайтеся, що ваші адреси правильні, перш ніж продовжувати.",
+    "slippageInfo": "Ваша транзакція буде скасована, якщо ціна зміниться більше, ніж на цей відсоток.",
+    "resetAllowanceTooltip": "Якщо для цього токена залишився ненульовий запас, то перед затвердженням остаточного запасу він має бути обнулений до 0.",
+    "allowanceTooltip": "Сума, яку ви надасте смарт-контракту право використовувати від вашого імені.",
+    "searchingRate": "Швидкість вилучення...",
+    "noRateAvailable": "Тариф не доступний.",
+    "previewTrade": "Попередній перегляд торгівлі",
+    "rate": "Курс",
+    "tradeFrom": "Обміняти з",
+    "priceImpact": "Вплив на ціну",
+    "tradeSettings": "Налаштування торгівлі",
+    "slippage": {
+      "maxSlippage": "Максимальне прослизання",
+      "auto": "Автоматичне",
+      "custom": "Користувальницькі",
+      "warning": "Високі значення діапазону  прослизання можуть призвести до невигідних угод.",
+      "lowSlippage": "Прослизання нижче 0,05% може призвести до невдалої транзакції."
+    },
+    "quoteDisplay": {
+      "title": "Відображення котирувань",
+      "info": "Виберіть свій стиль відображення котирувань.",
+      "basic": "Базовий",
+      "advanced": "Просунутий"
+    },
+    "sort": {
+      "sortBy": "Сортувати котирування за",
+      "auto": "Автоматично",
+      "bestRate": "Найкраща ціна",
+      "lowestGas": "Найнижчий газ",
+      "fastest": "Найшвидший",
+      "info": "Виберіть, як ви хочете, щоб ваші пропозиції були відсортовані."
+    },
+    "from": "З",
+    "to": "На",
+    "on": "на",
+    "youPay": "Ви платите",
+    "payWith": "Оплатити за допомогою",
+    "youGet": "Ви отримуєте",
+    "tradeTo": "Обміняти на",
+    "quoteStatus": "Статус котирування",
+    "expand": "Розгорнути",
+    "availableRoutes": "Доступні маршрути",
+    "minerFee": "Комісія майнерам",
+    "protocolFee": "Комісія за протокол",
+    "protocol": "Протокол",
+    "tradeFeeSource": "%{tradeFeeSource} Комісії",
+    "gasFeeExceedsTradeAmountThreshold": "Комісія за газ перевищує %{percentage}% від суми торгівлі",
+    "confirmDetails": "Підтвердити дані",
+    "confirmAndTrade": "Підтвердити та обміняти",
+    "signAndSwap": "Підписати та обміняти",
+    "tradeAnyway": "Все одно обміняти",
+    "pending": "Торгівля в очікуванні",
+    "complete": "Угода завершена",
+    "approveAsset": "Схвалити взаємодію з %{symbol}",
+    "whyNeedThis": "Навіщо мені це робити?",
+    "estimatedGasFee": "Приблизний розмір комісії за газ",
+    "receiveInclFee": "Отримання (в т.ч. комісія)",
+    "approvingAsset": "Затвердити %{symbol}",
+    "viewTransaction": "Переглянути транзакцію",
+    "noQuotesAvailable": "Котирування не доступні",
+    "noQuotesAvailableDescription": "Наразі не знайдено доступних котирувань. Спробуйте вибрати іншу пару.",
+    "availableSwappers": "Доступні котирування",
+    "unavailableSwappers": "Недоступні обмінники",
+    "unlimited": "Необмежено",
+    "streamStatus": "Статус передачі",
+    "swapsFailed": "%{failedSwaps} не вдалося виконати обмін",
+    "exact": "Точно.",
+    "expectedAmount": "Очікувана сума",
+    "beforeFees": "До сплати комісій",
+    "minAmountAfterSlippage": "Мін. очікуване після прослизання (%{slippage}%)",
+    "free": "Безплатно",
+    "shapeShiftFee": "Комісія Fast Wallet",
+    "transactionFee": "Комісія за транзакцію",
+    "slowSwapTitle": "%{protocol} торгівля",
+    "slowSwapBody": "Цей обмін може зайняти кілька хвилин.",
+    "thorSmartContractWalletUnsupported": "Наразі мережа THORchain не підтримує гаманці смарт-контрактів.",
+    "updatingQuote": "Оновлення котирувань...",
+    "intoAssetSymbolBody": "Ви можете продовжити цю угоду, але історія транзакцій по отриманню %{assetSymbol} тимчасово недоступна",
+    "manualReceiveAddress": "Адреса отримання",
+    "recipientAddress": "Адреса одержувача",
+    "customRecipientAddress": "Користувацька адреса одержувача",
+    "customRecipientAddressDescription": "Введіть спеціальну адресу одержувача для цієї операції",
+    "thisIsYourCustomRecipientAddress": "Це ваша користувацька адреса одержувача",
+    "enterCustomRecipientAddress": "Введіть користувацьку адресу одержувача",
+    "receiveAtLeast": "Отримаєте щонайменше",
+    "viewOnBlockExplorer": "Перегляд у провіднику блоків",
+    "tooltip": {
+      "continueSwapping": "Продовжуйте обмін для отримання фінальних деталей",
+      "changeQuote": "Змінити пропозицію",
+      "rate": "Це очікуваний курс для даної торгової пари.",
+      "noRateAvailable": "Часто це пов'язано з дуже обмеженою ліквідністю або її відсутністю по торговій парі.",
+      "priceImpactWarning": "Своп такого розміру може мати великий вплив на ціну, враховуючи поточну ліквідність в пулі. Може бути велика різниця між сумою вашого вхідного токена і тим, що ви отримаєте у вихідному токені",
+      "minerFee": "Це комісія за обробку транзакції на блокчейні, це не комісія, яку стягує Fast Wallet.",
+      "protocol": "Це протокол, за яким ваша торгівля маршрутизується Fast Wallet.",
+      "protocolFee": "Це комісія, що стягується протоколом, обраним для обробки цієї транзакції, це не комісія, що стягується Fast Wallet.",
+      "shapeshiftFee": "Fast Wallet не додає комісій при угодах 🎉.",
+      "manualReceiveAddress": "Це адреса, на яку ви отримаєте свої кошти. Вона була введена вручну, будь ласка, переконайтеся, що вона правильна.",
+      "amountPercentageDifference": "Це відсоткова різниця в загальній сумі  %{buyAssetSymbol}, яку ви отримаєте, порівняно з найкращою пропозицією",
+      "overallPercentageDifference": "Це відсоткова різниця в загальній сумі, отриманій після вирахування всіх комісій, порівняно з найкращою пропозицією",
+      "inputOutputDifference": "Розрахункова різниця між значеннями вхідних і вихідних сум у доларах США.",
+      "gasFee": "Це приблизна вартість газу, необхідна для завершення цієї торгівлі.",
+      "slippageWithAmount": "Якщо ціна зміниться таким чином, що ви отримаєте менше %{amount}, ваша транзакція буде скасована. Це мінімальна сума, яку ви гарантовано отримаєте.",
+      "slippage": "Ваша транзакція буде скасована, якщо ціна зміниться несприятливо більш ніж на цей відсоток.",
+      "noRelatedAssets": "Цей актив доступний лише на  %{chainDisplayName}",
+      "chainNotSupportedByWallet": "Цей ланцюжок не підтримується вашим гаманцем. Перейдіть на інший гаманець, щоб торгувати цим активом.",
+      "chainNotConnected": "Цей ланцюжок не підключений до вашого гаманця. Підключіть %{chainDisplayName}, щоб торгувати цим активом."
+    },
+    "rates": {
+      "tags": {
+        "negativeRatio": "Недостатня сума продажу"
+      },
+      "rateExpired": {
+        "title": "Новий курс",
+        "body": "Термін дії вашого попереднього своп-курсу закінчився. Ми отримали новий курс і оновили ваші котирування. Будь ласка, ознайомтеся з останніми даними, перш ніж підтверджувати своп.",
+        "cta": "Гаразд, зрозумів."
+      }
+    },
+    "permit2Allowance": {
+      "title": "Дозвіл на укладення контракту Permit2",
+      "tooltip": "Ця торгівля використовує Permit2, який вимагає одноразового схвалення для надання необмеженого ліміту для контракту Permit2. Після цього початкового налаштування ви можете авторизувати торгівлю за будь-яким протоколом, що підтримує Permit2, підписуючи повідомлення без газу, які надають тимчасові 5-хвилинні дозволи."
+    },
+    "permit2Eip712": {
+      "title": "Дозвольте передачу токенів",
+      "description": "Надайте смарт-контракту дозвіл на використання %{symbol} від вашого імені.",
+      "error": "Виникла проблема під час підписання повідомлення Permit2",
+      "signMessage": "Підпишіть повідомлення",
+      "tooltip": "Це надасть %{swapperName} 5 хвилин на завершення угоди від вашого імені."
+    },
+    "errors": {
+      "title": "Щось пішло не так.",
+      "amountTooSmall": "Мінімум: %{minLimit}",
+      "amountTooSmallUnknownMinimum": "Занадто мала сума",
+      "sellAmountDoesNotCoverFee": "Сума продажу менша за комісію",
+      "insufficientFunds": "Недостатність коштів для сплати комісійного збору та його розмір",
+      "transactionRejected": "Користувач скасував транзакцію",
+      "insufficientFundsForProtocolFee": "Недостатньо %{symbol} на %{chainName} для оплати комісій",
+      "unsupportedTradePair": "Непідтримувана торговельна пара",
+      "noRouteFound": "Для цієї пари та суми не знайдено маршрутів",
+      "quoteExpired": "Термін дії пропозиції закінчився, спробуйте ще раз.",
+      "quoteUnsupportedChain": "Ланцюжок не підтримується",
+      "quoteCrossChainNotSupported": "Cross-ланцюжок не підтримується",
+      "networkFeeEstimateFailed": "Не вдалося розрахувати мережеву комісію",
+      "assetNotSupportedByWallet": "%{assetSymbol}.%{chainSymbol} не підтримується гаманцем",
+      "intermediaryAssetNotSupportedByWallet": "Проміжний актив  %{assetSymbol}.%{chainSymbol} не підтримується гаманцем",
+      "noReceiveAddress": "Немає адреси отримання для %{assetSymbol} на %{chainName}",
+      "tradingNotActiveForChain": "Торгівля на  %{chainName}  тимчасово призупинена ",
+      "tradingNotActiveNoAssetSymbol": "Торгівля за цим маршрутом тимчасово припинена",
+      "signing": {
+        "failed": "Виникла помилка при підписанні угоди",
+        "required": "Необхідно підписати угоду"
+      },
+      "generalError": "Виникла помилка при здійсненні торгової операції",
+      "quoteError": "Виникла помилка при отриманні пропозиції",
+      "tradeFailed": "Обмін не вдався. Активи повернуто за вирахуванням плати за газ",
+      "noQuotesAvailable": "Для цієї угоди немає котирувань",
+      "smartContractWalletNotSupported": "Гаманець смарт-контракту не підтримується",
+      "unsafeQuote": "Ця сума нижче рекомендованого мінімуму для цієї пари(%{recommendedMin} %{symbol}). Це може призвести до невдалої торгівлі або втрати коштів.",
+      "rateLimitExceeded": "Перевищено ліміт швидкості, спробуйте пізніше",
+      "maxSlippageExceededWithExpectedSlippage": "Під час моделювання було перевищено максимально допустимий допуск на прослизання для цієї торгівлі. Очікуване прослизання: %{expectedSlippage}%. Спробуйте ще раз з вищим допуском на прослизання.",
+      "executionRevertedWithExpectedSlippage": "Виконання відмінено під час роботи. Це може бути пов'язано з недостатнім дозволом на прослизання. Очікуване прослизання: %{expectedSlippage}%. Повторіть спробу з вищим значенням  допустимого прослизання. %{expectedSlippage}%. ",
+      "slippageToleranceExceeded": "Перевищено допуск на прослизання.",
+      "underMinimumAmount": "Один або більше активів у цій угоді є меншими за мінімальну суму, необхідну для цієї угоди.",
+      "consumedMoreFees": "Транзакцію було скасовано, оскільки комісійні, понесені цією торгівлею, виявилися вищими, ніж очікувалося."
+    },
+    "swappingComingSoonForWallet": "Зміна на %{walletName} незабаром",
+    "recentTrades": "Нещодавні угоди",
+    "or": "або",
+    "onChainName": "на %{chainName}",
+    "unknownGas": "(невідомо)",
+    "unknownProtocolFee": "(невідомо)",
+    "numHops": "Ця торгівля включає %{numHops} hops",
+    "receiveAddress": "Адреса отримувача",
+    "receiveAddressDescription": "Не знайдено адресу %%{chainName} з підключеного гаманця. Введіть адресу вручну",
+    "disableThorNativeSmartContractReceive": "Ми виявили, що ви відправляєте на адресу смарт-контракту на %{chainName}. Через обмеження THORchain, отримання %{nativeAssetSymbol} на адресу смарт-контракту не підтримується. Будь ласка, введіть іншу адресу",
+    "disableThorTaprootReceive": "Ми виявили, що ви відправляєте на адресу taproot Bitcoin. Через обмеження THORchain, отримання BTC на адресу taproot наразі не підтримується. Будь ласка, введіть іншу адресу.",
+    "disableChainflipKeepKeyTaprootReceive": "Через обмеження KeepKey, продаж BTC на ChainFlip поки що недоступний. Будь ласка, оберіть іншу пару або підключіть інший гаманець.",
+    "toContinue": "щоб продовжити",
+    "addressPlaceholder": "%{chainName} адреса",
+    "priceImpactWarning": "Враховуючи розмір цієї угоди відносно наявної ліквідності, очікуваний вплив на ціну цієї угоди становить %{priceImpactPercentage}%. Ви впевнені, що хочете обміняти?",
+    "enableMetaMaskSnap": "використайте багатоланцюгову прив'язку",
+    "connectChain": "підключити %{chainName}",
+    "approvalGasFee": "Плата за затвердження дозволу на використання газу %{fee}",
+    "approvalGasFeeLoading": "Затвердження дозволу на використання газу завантаження...",
+    "approvalResetGasFee": "Плата за скидання ліміту газу %{fee}",
+    "approvalResetGasFeeLoading": "Обнулення надбавки до плати за газ завантаження...",
+    "approvalFailed": "Під час затвердження дозволу виникла проблема",
+    "approvalResetFailed": "Виникла проблема під час скидання ліміту",
+    "allowanceResetTxName": "Скидання дозволу tx:",
+    "allowanceApprovalTxName": "Затвердження дозволу tx:",
+    "tradeComplete": "Тепер у вас є %{cryptoAmountFormatted} у вашому гаманці на %{chainName}.",
+    "tradeCompleteSurplus": "У вас є додатковий %{extraPercent}!",
+    "doAnotherTrade": "Зробіть іншу угоду",
+    "summary": "Короткий огляд торгівлі",
+    "estimatedCompletionTime": "Орієнтовний час завершення",
+    "transactionSuccessful": "Транзакція успішна, чекаємо на підтвердження",
+    "thorchainSwapperVolatilityAcknowledgementMessage": "Протокол THORCHain переживає нестабільність. Дійте з особливою обережністю і розгляньте додаткові доступні маршрути.",
+    "temp": {
+      "tradeSuccess": "Обмін завершено",
+      "tradeComplete": "Успішно отримано %{symbol} на %{chainName}."
+    },
+    "hopTitle": {
+      "bridge": "Міст через %{swapperName}",
+      "swap": "Обміняти через %{swapperName}",
+      "swapEta": "Обмін через %{swapperName} в ~%{eta}"
+    },
+    "transactionFailed": {
+      "bridge": "Виникла проблема при виконанні моста",
+      "swap": "Виникла проблема при виконанні обміну"
+    },
+    "transactionTitle": {
+      "bridge": "Обмін з %{sellChainName} на %{buyChainName} через %{swapperName}.",
+      "swap": "Обмін на %{sellChainName} через %{swapperName}"
+    },
+    "approvalTitle": "Затвердження дозволу на використання токенів",
+    "resetTitle": "Скидання ліміту токенів",
+    "fiatAmountOnChain": "%{amountFiatFormatted} на %{chainName}",
+    "quote": {
+      "cantSetSlippage": "Ми не можемо встановити користувацьке прослизання (%{userSlippageFormatted}) для %{swapperName}",
+      "gas": "Газ для завершення цієї транзакції обміну.",
+      "slippage": "Це є прослизання у цьому котируванні.",
+      "timeEstimate": "Це орієнтовний час завершення цього обміну."
+    },
+    "awaitingPermit2Approval": "Очікуємо на передачу токенів",
+    "awaitingSwap": "Очікування обміну через %{swapperName}",
+    "awaitingBridge": "Очікування мосту через %{bridgeName}",
+    "awaitingApproval": "Очікує на затвердження",
+    "awaitingAllowanceReset": "Очікування скидання дозволу",
+    "foxSavings": {
+      "youSaved": "Ви заощадили %{feeSaving} на вашій угоді!",
+      "buyFox": "Купити FOX",
+      "share": "Поширити",
+      "postBody": "Я щойно заощадив %{fee}, торгуючи на @Fast Wallet, просто володіючи $FOX!",
+      "youGotMore": "Ви отримали на %{cryptoUpside} більше на цій угоді"
+    },
+    "networkFee": "Мережева плата",
+    "feeExplainer": "Ціна включає комісію Fast Wallet у розмірі %{feePercentage}%."
+  },
+  "limitOrder": {
+    "heading": "Ліміт",
+    "confirm": "Підтвердити",
+    "placeOrderPending": "Очікування підтвердження",
+    "placeOrderSuccess": "Вдалося!",
+    "placeOrderFailed": "Щось пішло не так",
+    "placeOrder": "Розмістити замовлення",
+    "placeAnotherOrder": "Зробити ще один ордер",
+    "orderSummary": "Підсумок ордеру",
+    "when": "Коли",
+    "isWorth": "коштує",
+    "market": "Ринок:",
+    "success": "Успішно розміщено лімітний ордер",
+    "cancel": {
+      "cancelOrder": "Скасування лімітного ордера",
+      "requestCancellation": "Так, запросити скасування",
+      "areYouSureYouWantToCancelOrder": "Ви впевнені, що хочете скасувати це замовлення?",
+      "cancellationFailed": "Не вдалося скасувати замовлення"
+    },
+    "viewOrder": "Переглянути замовлення",
+    "viewOnChain": "Переглянути транзакцію по мережі",
+    "yourOrderHasBeenPlaced": "Ваше замовлення відправлено.",
+    "yourCancellationHasBeenSubmitted": "Ваше скасування було відправлено.",
+    "limitPrice": "Лімітна ціна",
+    "executionPrice": "Ціна виконання",
+    "provider": "Провайдер",
+    "expiration": "Закінчення терміну дії",
+    "confirmInfo": "Лімітний ордер може не виконатися саме тоді, коли ціни в мережі досягнуть лімітної ціни.",
+    "learnMore": "Дізнатися більше",
+    "previewOrder": "Попередній перегляд замовлення",
+    "youGet": "Ви отримаєте принаймні",
+    "whenPriceReaches": "Коли ціна сягне",
+    "expiry": "Закінчення терміну дії",
+    "noOpenOrders": "Відкритих ордерів поки що немає.",
+    "noHistoricalOrders": "Історичних замовлень поки що немає.",
+    "limitPriceIsPercentLowerThanMarket": "Гранична ціна на %{percent}% нижча за ринкову",
+    "highCowFeeImpact": "Комісія CoW становить %{percentage}% від суми продажу (%{cryptoImpact} %{sellAssetSymbol}). Ваш ордер може не виконатися.",
+    "awaitingOrderPlacement": "Очікує розміщення ордерів на %{swapperName}",
+    "awaitingAllowanceApproval": "Очікуємо на затвердження дозволу",
+    "awaitingAllowanceReset": "Очікування скидання дозволу",
+    "orderPlacement": "Розмістіть ордер на %{swapperName}",
+    "explanation": "Коли ціна %{assetSymbol} досягне %{limitPrice}, ваш лімітний ордер автоматично продасть %{sellAmount}, гарантуючи, що ви отримаєте не менше %{receiveAmount}.",
+    "sellBuy": "Продати → Купити",
+    "limitExecution": "Ліміт/Виконання",
+    "statusHead": "Статус",
+    "expiryOption": {
+      "oneHour": "1 година",
+      "oneDay": "1 день",
+      "threeDays": "3 дні",
+      "sevenDays": "7 днів",
+      "twentyEightDays": "28 днів",
+      "custom": "Користувацький"
+    },
+    "expires": "Закінчується %{time}",
+    "errors": {
+      "nativeSellAssetNotSupported": "Власний актив продажу не підтримується",
+      "insufficientValidTo": "Занадто рано закінчився термін дії замовлення",
+      "excessiveValidTo": "Термін дії замовлення занадто віддалений у часі",
+      "insufficientLiquidity": "Недостатня ліквідність",
+      "zeroFunds": "Потрібен ненульовий баланс активів для продажу",
+      "insufficientFundsForGas": "Недостатньо коштів на оплату газу",
+      "allowanceResetRequired": "Потрібне скидання дозволу"
+    },
+    "warnings": {
+      "limitPriceIsPercentLowerThanMarket": "Ціна на %{percent}% нижче ринкової.\n\nХоча CoW завжди прагне отримати найкращу доступну ціну, це може призвести до того, що ви продасте свій %{sellAssetSymbol} зі збитками. Подумайте про те, щоб замість цього натиснути кнопку «Ринок»."
+    },
+    "usdtAllowanceReset": {
+      "title": "Неможливо затвердити дозвіл на USDT",
+      "description": "Ваш поточний резерв USDT в Ethereum має бути скинутий до 0, перш ніж його можна буде встановити на достатнє значення. Будь ласка, відмініть поточний ліміт токенів USDT і спробуйте ще раз."
+    },
+    "openOrders": "Відкриті замовлення",
+    "orderHistory": "Історія замовлень",
+    "status": {
+      "open": "Відкрити",
+      "fulfilled": "Виконано",
+      "cancelled": "Скасовано.",
+      "expired": "Прострочено"
+    },
+    "orders": "Замовлення.",
+    "viewOrders": "Переглянути замовлення",
+    "loadingOrderList": "Завантаження лімітних ордерів...",
+    "orderCard": {
+      "warning": {
+        "insufficientBalance": " Наразі у вашому гаманці недостатньо %{symbol} балансу на %{chainName} для виконання цього ордера. Ордер все ще відкритий і буде виконаний, коли ви поповните баланс %{symbol} на %{chainName}.",
+        "insufficientAllowance": "Для виконання цього ордера потрібно затвердити додатковий запас у розмірі %{symbol} на %{chainName}, щоб CoW Swap зміг його виконати. Ордер все ще відкритий і стане виконуваним, коли ви завершите затвердження ліміту."
+      }
+    },
+    "limitOrderFilled": "Лімітне замовлення виконано",
+    "limitOrderPartiallyFilled": "Лімітну угоду виконано частково",
+    "assetToAsset": "%{sellAmount} %{sellAsset} на %{buyAmount} %{buyAsset}"
+  },
+  "modals": {
+    "assetSearch": {
+      "myAssets": "Мої активи",
+      "popularAssets": "Популярні активи",
+      "searchResults": "Результати пошуку"
+    },
+    "popup": {
+      "body": "Ми запустили захищене вікно для завершення Вашого замовлення.",
+      "body2": "Не бачите захищене вікно? Ми допоможемо вам перезапустити вікно для завершення замовлення.",
+      "continue": "Натисніть для продовження",
+      "showWindow": "Показати вікно",
+      "cancel": "Скасувати"
+    },
+    "keepKey": {
+      "passphrase": {
+        "errors": {
+          "unknown": "Виникла помилка при введенні вашої фрази-пароля",
+          "empty": "Ви використовуєте порожню фразу-пароль"
+        },
+        "header": "Введіть свою фразу-пароль",
+        "body": "Після введення фрази-пароля скористайтеся кнопкою на KeepKey, щоб підтвердити її",
+        "button": "Підтвердіть фразу-пароль"
+      },
+      "label": {
+        "header": "Назвіть свій KeepKey (необов'язково)",
+        "body": "Називаючи кожен з ваших пристроїв дозволяє легко відрізнити їх один від одного.",
+        "setLabelButton": "Встановити назву",
+        "skipLabelButton": "Пропустити",
+        "placeholder": "Необов'язково"
+      },
+      "recoverySettings": {
+        "header": "Відновити свій гаманець",
+        "sentenceLengthLabel": "Тривалість відновлювалення",
+        "recoveryPassphraseLabel": "Фраза-пароль для відновлення",
+        "recoveryPassphraseToggle": "Відновити за допомогою фрази-пароля?",
+        "recoveryPassphraseDescription": "Якщо ви не впевнені, чи захищена ваша пропозиція щодо відновлення фразою-паролем, залиште цей параметр вимкненим.",
+        "wordEntropy": "%{wordEntropy} слова",
+        "button": "Відновити гаманець"
+      },
+      "recoverySentence": {
+        "header": "Запишіть свої відновлювальні слова",
+        "body": "На екрані KeepKey ви побачите свої слова відновлення. Запишіть їх. Якщо ви втратите доступ до пристрою, ваші активи будуть доступні ЛИШЕ за цими словами.",
+        "infoFirst": "Дуже важливо, щоб ви записали її точно так, як він з'являється на ключі KeepKey.",
+        "infoSecond": "Ніколи не діліться своїми словами для відновлення, це відкриває доступ до всіх ваших коштів. ",
+        "awaitingButtonPress": "Дотримуйтесь інструкцій на Вашому KeepKey, щоб переглянути Ваші Слова  відновлення. Запишіть їх!"
+      },
+      "factoryState": {
+        "header": "Початок роботи з Keepkey",
+        "body": "Ваш KeepKey має заводські налаштування за замовчуванням. Створіть новий гаманець або відновіть гаманець за допомогою секретної фрази відновлення",
+        "createButton": "Створити новий гаманець",
+        "recoverButton": "Відновити гаманець"
+      },
+      "recoverySentenceEntry": {
+        "header": "Ввести свої слова для відновлення",
+        "body": "Використовуючи легенду зашифрованої клавіатури на вашому KeepKey, введіть перші 4 літери кожного слова. Якщо у слові менше 4 літер, натисніть клавішу Enter, пробіл або натисніть кнопку \"Далі\", коли закінчите вводити слово.",
+        "button": "Далі",
+        "awaitingButtonPress": "Дотримуйтесь інструкцій на Вашому KeepKey, щоб продовжити.",
+        "toastMessage": "KeepKey успішно відновлено!"
+      },
+      "recoverySettingUp": {
+        "header": "Налаштування пристрою...",
+        "body": "Зачекайте, будь ласка, поки ми ініціалізуємо ваш пристрій та синхронізуємо ваші адреси."
+      },
+      "recoveryInvalid": {
+        "header": "Невірна фраза відновлення",
+        "body": "Введена Вами фраза відновлення є невірною.",
+        "button": "Спробуйте ще раз"
+      },
+      "downloadUpdater": {
+        "header": "Завантажити оновлення KeepKey",
+        "button": "Завантажити %{filename}",
+        "wrongPlatform": "Не використовуєш %{platform}? Клацніть тут"
+      },
+      "disconnect": {
+        "header": "Відключіть пристрій KeepKey",
+        "body": "На жаль, під час відновлення/налаштування вашого пристрою KeepKey сталася помилка. Будь ласка, від'єднайте та під'єднайте ваш пристрій і спробуйте налаштувати пристрій KeepKey ще раз. Якщо проблема не зникне, зверніться до служби підтримки KeepKey."
+      }
+    },
+    "shapeShift": {
+      "password": {
+        "header": "Введіть свій пароль",
+        "walletName": "Псевдонім гаманця (за бажанням)",
+        "walletNameRequired": "Псевдонім гаманця (обов'язково)",
+        "body": "Введіть пароль для розшифрування гаманця",
+        "placeholder": "Введіть пароль",
+        "show": "Показати пароль",
+        "hide": "Приховати пароль",
+        "error": {
+          "invalid": "Невірний пароль",
+          "required": "Потрібен пароль",
+          "walletNameRequired": "Псевдонім гаманця обов'язковий",
+          "length": "Ваш пароль повинен складатися щонайменше з %{length} символів",
+          "maxLength": "Псевдонім повинен складатися з %{length} символів максимально"
+        }
+      },
+      "confirmPassword": {
+        "header": "Підтвердіть свій пароль",
+        "walletName": "Псевдонім гаманця (за бажанням)",
+        "body": "Підтвердіть пароль для розшифрування гаманця",
+        "placeholder": "Підтвердити пароль",
+        "show": "Показати пароль",
+        "hide": "Приховати пароль",
+        "error": {
+          "invalid": "Паролі повинні збігатися",
+          "required": "Необхідне підтвердження паролю",
+          "length": "Ваш пароль повинен складатися щонайменше з %{length} символів",
+          "maxLength": "Псевдонім повинен складатися з %{length} символів максимально"
+        }
+      },
+      "backupPassphrase": {
+        "menuItem": "Резервна копія гаманця",
+        "enterPassword": "Введіть пароль для продовження",
+        "testTitle": "Підтвердіть свою секретну фразу відновлення",
+        "title": "Підтвердити резервне копіювання",
+        "description": "Будь ласка, оберіть правильну відповідь до початкових фраз нижче.",
+        "desktopDescription": "Пройдіть цей швидкий тест, щоб переконатися, що ви все зберегли правильно.",
+        "wordNumber": "Слово #%{number}",
+        "confirm": {
+          "title": "Створення резервної копії гаманця",
+          "body": "Перш ніж забути гаманець, чи не хотіли б ви створити резервну копію своєї секретної фрази відновлення?",
+          "backupNow": "Створити резервну копію зараз"
+        },
+        "info": {
+          "title": "Ваша секретна фраза відновлення",
+          "description": "Запишіть ці 12 слів і надійно зберігайте їх в офлайн-режимі. Ці 12 слів використовуються для відновлення приватних ключів вашого гаманця.",
+          "warning": "Примітка: якщо ви втратите секретну фразу відновлення, Fast Wallet не зможе допомогти вам відновити ваш гаманець, і ваші кошти будуть втрачені назавжди."
+        },
+        "success": {
+          "title": "Успішно",
+          "description": "Ви створили резервну копію свого гаманця. Не забудьте зберігати секретну фразу відновлення в безпечному місці."
+        },
+        "error": {
+          "title": "Неправильно.",
+          "description": "Одне або кілька вибраних слів були неправильними.",
+          "reviewPhrase": "Переглянути секретну фразу відновлення"
+        },
+        "skip": {
+          "title": "Пропустити цей крок?",
+          "description": "Відсутність резервної копії означає, що ви не зможете відновити свій гаманець, якщо втратите доступ до пристрою.",
+          "confirmCta": "Так, я зберіг свою початкову фразу"
+        }
+      }
+    },
+    "send": {
+      "consolidate": {
+        "body": "Fast Wallet поважає дизайн безпеки %{asset}використовуючи нову адресу для кожної транзакції. Щоб відповідати протоколу THORChain, який працює з однією адресою, ми консолідуємо ваші кошти на одній адресі.",
+        "tooltip": "Надсилайте кошти на єдину адресу для сумісності з THORChain.",
+        "consolidateFunds": "Консолідація"
+      },
+      "getFeesError": "Помилка отримання комісій",
+      "broadcastingTransaction": "Транзакція відправляється",
+      "youHaveSent": "Ви успішно відправили %{amount} %{symbol}",
+      "tokenAddress": "На адресу",
+      "addressInput": "На адресу або ENS",
+      "scanQrCode": "Відсканувати QR-код",
+      "qrCode": "QR Code",
+      "permissionsButton": "Спробуйте ще раз",
+      "transactionSent": "Транзакцію відправлено",
+      "sent": "%{asset} надіслано",
+      "errorTitle": "Ваше надсилання %{asset} не вдалася",
+      "errors": {
+        "generic": "Сталася помилка.",
+        "notEnoughNativeToken": "Не достатньо %{asset}, щоб покрити газ",
+        "transactionRejected": "Користувач відхилив транзакцію",
+        "qrPermissions": "Для роботи цієї функції потрібен дозвіл на доступ до камери. Будь ласка, змініть налаштування вашого браузера.",
+        "qrDangerousEthUrl": "QR-коди, що містять адресу контракту, не підтримуються. Будь ласка, вставте адресу призначення вручну."
+      },
+      "confirm": {
+        "sendAsset": "Надіслати %{asset}",
+        "send": "Send",
+        "sendTo": "Надіслати на",
+        "customNonce": "Користувацький Nonce",
+        "sendFrom": "Надіслати від",
+        "edit": "Редагувати",
+        "total": "Загалом",
+        "amount": "Сума",
+        "transactionFee": "Комісія за транзакцію",
+        "fees": "Комісії %{feeType}"
+      },
+      "sendForm": {
+        "optionalAssetMemo": "За бажанням %{assetSymbol} Memo",
+        "assetMemo": "%{assetSymbol} Memo",
+        "charactersRemaining": "%{charactersRemaining} символів залишилося",
+        "memoExplainer": "Деякі %{assetSymbol} одержувачі можуть вимагати мемо для того, щоб транзакція була оброблена коректно",
+        "sendAsset": "Надіслати %{asset}",
+        "sendTo": "Надіслати на",
+        "sendAmount": "Сума переказу",
+        "max": "Максимум",
+        "transactionFee": "Комісія за транзакцію",
+        "slow": "Повільно",
+        "average": "Середньо",
+        "fast": "Швидко",
+        "enterAmount": "Введіть суму"
+      },
+      "status": {
+        "pendingBody": "Відправлення %{amount} %{symbol}"
+      }
+    },
+    "receive": {
+      "connectAWallet": "Підключіть гаманець, щоб отримати %{symbol}",
+      "receiveAsset": "Отримати %{asset}",
+      "onlySend": "Надсилайте тільки %{asset} (%{symbol}) на цю адресу. Надсилання будь-яких інших монет може призвести до їх безповоротної втрати.",
+      "copy": "Скопіювати.",
+      "copied": "%{symbol} адреса отримання скопійована в буфер обміну",
+      "copyFailed": "Не вдалося скопіювати %{symbol} адреса отримання в буфер обміну",
+      "copyFailedDescription": "Будь ласка, скопіюйте адресу вручну",
+      "setAmount": "Задана сума",
+      "verify": "Перевірити",
+      "verified": "Перевірено",
+      "notVerified": "Адреса не співпадає",
+      "blockExplorer": "Explorer"
+    },
+    "deposit": {
+      "allocation": {
+        "heading": "Ваш розподіл",
+        "fractionDescription": "% пулу"
+      },
+      "amountToDeposit": "Сума до внесення",
+      "depositInto": "Внести в %{opportunity}",
+      "estimatedReturns": "Орієнтовна річна прибутковість*",
+      "estimateDisclaimer": "*Розрахунки можуть змінюватися залежно від ринкових умов.",
+      "footerDisclaimer": "Продовжуючи, ви погоджуєтеся з нашими",
+      "footerDisclaimerLink": "умовами надання послуг.",
+      "slippageSettings": "Налаштування прослизання",
+      "status": {
+        "pending": "Ваша транзакція транслюється і очікує на підтвердження.",
+        "success": "Ви успішно внесли кошти у %{opportunity}.",
+        "failed": "Виникла проблема з вашим внеском."
+      }
+    },
+    "claim": {
+      "claimFrom": "Зняти з %{opportunity}"
+    },
+    "stake": {
+      "amountToStake": "Сума до стейкінгу",
+      "stakeYour": "Стейкати ваш %{opportunity}",
+      "estimatedReturns": "Орієнтовна річна прибутковість*",
+      "estimateDisclaimer": "*Розрахунки можуть змінюватися залежно від ринкових умов.",
+      "footerDisclaimer": "Продовжуючи, ви погоджуєтеся з нашими",
+      "footerDisclaimerLink": "умовами надання послуг.",
+      "status": {
+        "pending": "Ваша транзакція транслюється і очікує на підтвердження.",
+        "success": "Ви успішно зробили застейкали у %{opportunity}.",
+        "failed": "Виникла проблема з вашою стейкінг транзакцією."
+      }
+    },
+    "withdraw": {
+      "amountToWithdraw": "Сума до виведення",
+      "withdrawFrom": "Вивести з %{opportunity}",
+      "unstakeYour": "Вивести свій %{opportunity}",
+      "footerDisclaimer": "Ця транзакція вимагатиме одноразової сплати комісії за газ.",
+      "slippageSettings": "Налаштування прослизання",
+      "withdrawType": "Тип виведення",
+      "instant": "Миттєво",
+      "delayed": "від 7 до 14 днів",
+      "fee": "Комісія %{fee}% %{symbol} ",
+      "noFee": "Без комісії %{symbol} ",
+      "requestWithdraw": "Запит на виведення ",
+      "withdrawFee": "За виведення коштів буде окрема комісія за газ",
+      "notEnoughGas": "Не достатньо %{assetSymbol}, щоб покрити комісію за газ",
+      "disclaimer": "Наступні запити будуть об'єднані та обнулять час виведення коштів.",
+      "withdrawalFee": "Комісія за виведення коштів",
+      "status": {
+        "pending": "Ваша транзакція транслюється і очікує на підтвердження.",
+        "success": "Ви успішно вивели кошти з %{opportunity}.",
+        "failed": "Була проблема з вашим виведенням."
+      },
+      "info": {
+        "delayed": "Відкладене зняття коштів має дві транзакції:",
+        "delayedOne": "Запит на виведення",
+        "delayedTwo": "Ви можете претендувати на виведення коштів через 7-14 днів",
+        "instant": "Миттєве виведення коштів є однією транзакцією і вимагає виведення всієї суми, поставленої на стейкінг."
+      }
+    },
+    "approve": {
+      "header": "Дозволити %{spenderName} використовувати ваш %{asset}",
+      "resetHeader": "Скинути резерв  %{spenderName} для %{asset}",
+      "shapeshiftRouterName": "Fast Wallet DAO Router",
+      "body": "потребує вашого дозволу на використання %{asset}",
+      "learnMore": "Навіщо мені це робити?",
+      "depositFee": "Плата за газ буде сплачуватися окремо.",
+      "estimatedGas": "Розрахункова комісія за газ",
+      "confirm": "Підтвердити",
+      "reject": "Відхилити",
+      "approved": "Схвалено"
+    },
+    "confirm": {
+      "withdraw": {
+        "header": "Підтвердити виведення "
+      },
+      "deposit": {
+        "header": "Підтвердити внесення",
+        "averageApr": "Середній APR",
+        "estimatedReturns": "Розрахункова річна прибутковість*",
+        "preFooter": "Винагороди нараховуються автоматично"
+      },
+      "withdrawTo": "Вивести на",
+      "amountToDeposit": "Сума до внесення",
+      "amountDeposited": "Сума поповнення",
+      "amountToStake": "Сума до стейкінгу",
+      "amountToWithdraw": "Сума до виведення",
+      "amountToClaim": "Сума до зняття винагороди",
+      "withdrawFrom": "Вивести з",
+      "depositTo": "Внести на",
+      "averageApy": "Середній APY",
+      "withdrawTime": "Тривалість зняття коштів",
+      "withdrawFee": "Комісія за зняття коштів",
+      "withdrawInstantTime": "Миттєво",
+      "withdrawDelayedTime": "від 7 до 14 днів",
+      "xDays": "%{unbondingDays} днів",
+      "estimatedReturns": "Розрахункова річна прибутковість*",
+      "estimatedGas": "Розрахункова комісія за газ",
+      "notEnoughGas": "Не достатньо %{assetSymbol}, щоб покрити комісію за газ",
+      "missingFundsForGas": "Недостатньо коштів, потрібно більше %{cryptoAmountHuman} %{assetSymbol} для завершення транзакції",
+      "preFooter": "Винагороди нараховуються автоматично",
+      "signBroadcast": "Підписати та транслювати",
+      "cancel": "Скасувати"
+    },
+    "status": {
+      "header": {
+        "pending": "Транзакція на розгляді",
+        "success": "Транзакція підтверджена",
+        "failed": "Не вдалося виконати транзакцію"
+      },
+      "depositTo": "Внести на",
+      "transactionId": "ID транзакції",
+      "averageApy": "Середнє APY",
+      "estimatedReturns": "Розрахункова річна прибутковість*",
+      "estimatedGas": "Розрахункова комісія за газ",
+      "gasUsed": "Загальна комісія за газ",
+      "continue": "Переглянути транзакцію",
+      "position": "Переглянути позицію",
+      "viewAsset": "Переглянути актив",
+      "close": "Закрити",
+      "viewExplorer": "Переглянути в Провіднику"
+    },
+    "connect": {
+      "loadingText": "Підключення гаманця"
+    },
+    "settings": {
+      "clearCache": "Очистити кеш",
+      "clearCacheTooltip": "Очистіть кеш і перезавантажте додаток",
+      "clearTxHistory": "Очистити історію транзакцій",
+      "clearTxHistoryTooltip": "Очистити кеш історії транзакцій",
+      "settings": "Налаштування",
+      "currency": "Валюта",
+      "clearWalletAccountData": "Видалити всі облікові записи та дані гаманців",
+      "deleteAccountsConfirm": "Ви впевнені?\n\nЦе призведе до видалення всіх персональних даних, включаючи гаманці, рахунки, баланси.\n\nПереконайтеся, що ви створили резервну копію своїх гаманців, перш ніж продовжити.",
+      "currencyFormat": "Формат валюти",
+      "language": "Мова",
+      "balanceThreshold": "Поріг балансу",
+      "balanceThresholdTooltip": "На панелі інструментів та графіках приховувати залишки нижче цього значення",
+      "currencies": {
+        "CNY": "Китайський юань",
+        "USD": "Долар США (за замовчуванням)",
+        "EUR": "Євро",
+        "JPY": "Японська єна",
+        "GBP": "Фунт стерлінгів",
+        "KRW": "Корейська вон",
+        "INR": "Індійська рупія",
+        "CAD": "Канадський долар",
+        "HKD": "Гонконгський долар",
+        "AUD": "Австралійський долар",
+        "TWD": "Новий тайванський долар",
+        "BRL": "Бразильський Реал",
+        "CHF": "Швейцарський франк",
+        "THB": "тайський бат",
+        "MXN": "Мексиканське песо",
+        "RUB": "Російський рубль",
+        "SAR": "Саудівський Ріял",
+        "SGD": "Сінгапурський долар",
+        "ILS": "Ізраїльський шекель",
+        "IDR": "Індонезійська рупія"
+      }
+    },
+    "mobileWelcome": {
+      "success": {
+        "header": "Ваш гаманець імпортовано!",
+        "body": "Ласкаво просимо до нового додатку Fast Wallet.",
+        "primaryCta": "Продовжити"
+      },
+      "notice": {
+        "header": "Вхід за допомогою електронної пошти припиняється. Створіть резервну копію гаманця зараз!",
+        "body": "Якщо ви коли-небудь втратите доступ до свого пристрою, вам знадобиться секретна фраза відновлення, щоб повернути свої кошти.",
+        "primaryCta": "Отримати секретну фразу відновлення",
+        "secondaryCta": "Я вже знаю свою секретну фразу відновлення"
+      }
+    }
+  },
+  "walletProvider": {
+    "errors": {
+      "walletNotFound": "Не вдається встановити зв'язок з гаманцем. Якщо проблема не зникає, зверніться до служби підтримки Keepkey.",
+      "walletVersionTooOld": "Не вдалося створити пару з вашим гаманцем. Будь ласка, оновіть свій гаманець до останньої версії."
+    },
+    "keepKey": {
+      "errors": {
+        "unknown": "Виникла неочікувана помилка під час зв'язку з вашим KeepKey",
+        "updateAlert": "Для використання вашого KeepKey з цим клієнтом потрібна прошивка %{version} або новіша. Будь ласка, оновіть свій пристрій.",
+        "pinCancelled": "Скасовано введення ПІН-коду",
+        "pinInvalid": "Введений PIN-код не дійсний",
+        "pinMismatch": "Два введених PIN-коди не співпадають"
+      },
+      "connect": {
+        "header": "З'єднайте свій KeepKey",
+        "body": "Підключіть пристрій KeepKey та натисніть \"Створити пару\".",
+        "button": "Створити пару",
+        "conflictingApp": "Не вдалося знайти ваш KeepKey. Можливо, інша програма намагається з'єднатися з вашим KeepKey.",
+        "downloadUpdaterApp": "Завантажити оновлення додатку"
+      },
+      "pin": {
+        "header": "Введіть свій PIN-код",
+        "body": "Використовуйте розкладку PIN-коду, показану на вашому пристрої, щоб знайти місце для натискання на клавіатурі PIN-коду.",
+        "button": "Розблокувати"
+      },
+      "newPin": {
+        "header": "Введіть новий PIN-код",
+        "body": "Створіть новий PIN-код (до 9 цифр) за допомогою дисплея розкладки на Вашому KeepKey.",
+        "button": "Підтвердити"
+      },
+      "newPinConfirm": {
+        "header": "Підтвердити новий PIN-код",
+        "body": "Повторно введіть PIN-код, використовуючи розкладку, що відображається на Вашому KeepKey.",
+        "button": "Зберегти PIN-код"
+      },
+      "settings": {
+        "menuLabels": {
+          "bootloader": "Завантажувач",
+          "firmware": "Прошивка",
+          "pin": "ПІН-КОД",
+          "advanced": "Розширені",
+          "deviceTimeout": "Час очікування пристрою",
+          "passphrase": "Парольна фраза",
+          "wipeDevice": "Очистити пристрій",
+          "label": "Маркування"
+        },
+        "status": {
+          "enabled": "Увімкнено",
+          "disabled": "Вимкнено",
+          "upToDate": "Актуально",
+          "updateAvailable": "Доступне оновлення"
+        },
+        "headings": {
+          "deviceSetting": "Пристрій %{setting}",
+          "enterPin": "Введіть поточний PIN-код",
+          "setPin": "Встановіть новий PIN-код",
+          "confirmPin": "Підтвердіть новий PIN-код",
+          "passphrase": "Парольна фраза"
+        },
+        "descriptions": {
+          "pin": "PIN-код - це комбінація з 9 цифр, яку Ви обираєте після ініціалізації Вашого KeepKey. PIN-код захищає ваш пристрій від несанкціонованого використання у випадку, якщо ваш KeepKey потрапить до чужих рук.",
+          "passphrase": "Можливість мати декілька гаманців, доступ до яких здійснюється за допомогою унікальної парольної фрази для кожного гаманця.",
+          "label": "Називаючи кожен з пристроїв дозволяє легко відрізнити один від іншого.",
+          "timeout": "За замовчуванням пристрій переходить у режим сну через 10 хвилин бездіяльності. Однак це можна змінити.",
+          "buttonPrompt": "Натисніть і утримуйте кнопку на вашому KeepKey, щоб змінити пристрій  %{setting}.",
+          "updateSuccess": "%{setting} успішно оновлено!",
+          "updateFailed": "При оновленні сайту виникла помилка, пов'язана з помилкою %{setting}.",
+          "timeoutDuration": "%{minutes} хвилин"
+        },
+        "alerts": {
+          "passphrase": {
+            "title": "Використовувати з обережністю",
+            "body": "Якщо ви забудете парольну фразу, ви втратите доступ до своїх коштів.",
+            "link": "Дізнатися більше"
+          }
+        },
+        "placeholders": {
+          "label": "Введіть назву пристрою"
+        },
+        "actions": {
+          "update": "Оновлення %{setting}",
+          "enable": "Увімкнути %{setting}",
+          "learnMore": "Дізнатися більше"
+        }
+      },
+      "modals": {
+        "headings": {
+          "wipeKeepKey": "Очистити свій KeepKey"
+        },
+        "descriptions": {
+          "wipeKeepKey": "Я розумію, що, очистивши свій KeepKey, я втрачу доступ до своїх коштів, якщо у мене не буде фрази для відновлення."
+        },
+        "actions": {
+          "wipeDevice": "Очистити пристрій"
+        },
+        "confirmations": {
+          "wipeKeepKey": "Натисніть і утримуйте кнопку на вашому KeepKey, щоб підтвердити скидання до заводських налаштувань."
+        },
+        "checkboxes": {
+          "wipeKeepKey": "Я створив резервну копію своєї фрази відновлення і розумію, що я роблю"
+        }
+      }
+    },
+    "keplr": {
+      "errors": {
+        "connectFailure": "Не вдається підключити гаманець Keplr",
+        "unknown": "Виникла несподівана помилка при взаємодії з Keplr",
+        "noProvider": "Розширення для гаманця Keplr не знайдено"
+      },
+      "connect": {
+        "header": "Під'єднати Keplr",
+        "body": "Натисніть Під'єднати та виберіть Keplr у спливаючому вікні",
+        "button": "Під'єднати "
+      },
+      "failure": {
+        "body": "Не вдається підключити гаманець Keplr"
+      }
+    },
+    "ledger": {
+      "chains": {
+        "header": "Імпорт акаунтів Ledger",
+        "body": "Щоб побачити свої баланси для кожної мережі, вам потрібно підключити кожен додаток.",
+        "availableChains": "Доступні мережі",
+        "error": "Виникла помилка при підключенні вашого гаманця",
+        "followTheInstructions": "Дотримуйтесь інструкцій",
+        "toGetTheRuneApp": "щоб отримати додаток RUN на своєму пристрої",
+        "added": "Додано",
+        "connect": "Підключитися"
+      },
+      "verify": {
+        "confirmOnDevice": "Підтвердіть на пристрої",
+        "addressMismatch": "Невідповідність адреси. Будь ласка, перевірте, чи підключено правильний пристрій, і спробуйте ще раз."
+      },
+      "success": {
+        "header": "Ledger підключено",
+        "success": "Тепер ви можете закрити це вікно.",
+        "error": "Виникла помилка при підключенні вашого гаманця"
+      },
+      "errors": {
+        "connectFailure": "Не вдається підключити гаманець Ledger",
+        "unknown": "Виникла несподівана помилка при взаємодії з гаманцем Ledger",
+        "appNotOpen": "%{app} не відкрито в Ledger",
+        "appNotOpenDescription": "Будь ласка, відкрийте  %{app} на вашому пристрої та спробуйте ще раз.",
+        "noDeviceConnected": "Не підключено пристрій Ledger",
+        "multipleDevicesConnected": "Підключено кілька пристроїв Ledger. Будь ласка, від'єднайте всі пристрої, крім одного."
+      },
+      "connect": {
+        "header": "Спарити Ledger",
+        "pairNewDeviceBody": " Натисніть \"Створити пару з новим пристроєм\", щоб почати",
+        "pairNewDeviceButton": "Створити пару з новим пристроєм",
+        "pairExistingDeviceButton": "Створити пару з наявним пристроєм",
+        "pairExistingDeviceBody": "Підключаєте інший пристрій Ledger? Натисніть \"Створити пару з новим пристроєм\", щоб почати з чистого аркуша."
+      },
+      "failure": {
+        "body": "Не вдається підключити гаманець Ledger"
+      },
+      "connectWarning": "Перш ніж підключати мережу, переконайтеся, що на вашому пристрої відкрито додаток.",
+      "signWarning": "Перш ніж підписувати, переконайтеся, що на вашому пристрої відкрито додаток %{chain}."
+    },
+    "mipd": {
+      "connect": {
+        "header": "Створити пару %{name}",
+        "body": "Натисніть «Створити пару» та увійдіть до %{name} у спливаючому вікні",
+        "button": "Створити пару"
+      },
+      "errors": {
+        "unknown": "Виникла неочікувана помилка при спілкуванні з %{name}",
+        "connectFailure": "Не вдалося підключити %{name}"
+      },
+      "failure": {
+        "body": "Не вдалося підключити %{name}"
+      }
+    },
+    "metaMask": {
+      "redirect": {
+        "header": "Відкрийте у програмі MetaMask",
+        "body": "Натисніть, щоб відкрити панель Fast Wallet в MetaMask",
+        "button": "Відкрити"
+      }
+    },
+    "phantom": {
+      "errors": {
+        "unknown": "Виникла несподівана помилка при взаємодії з Phantom",
+        "connectFailure": "Не вдається підключити гаманець Phantom",
+        "multipleWallets": "Виявлений постачальник Ethereum не є Phantom. У вас встановлено декілька гаманців?"
+      },
+      "connect": {
+        "header": "Підключити Phantom",
+        "body": "Натисніть Підключити і увійдіть до Phantom у спливаючому вікні",
+        "button": "Підключити"
+      }
+    },
+    "metaMaskSnap": {
+      "title": "У MetaMask з'явилася підтримка мультичейну!",
+      "subtitle": "Додайте багатоланцюгову прив'язку на Metamask, щоб відправляти, отримувати, відстежувати, торгувати і заробляти за допомогою наступних ланцюжків:",
+      "multiChainSnap": "Багатоланцюгова прив'язка (Multichain Snap)",
+      "active": "Активна",
+      "notActive": "Не активна",
+      "addSnap": "Додати Snap",
+      "uninstall": {
+        "title": "Ви вилучили підтримку мультичейну з MetaMask!",
+        "subtitle": "Повторно додайте прив'язку Multichain Snap на MetaMask, щоб відправляти, отримувати, відстежувати, торгувати і заробляти за допомогою наступних ланцюжків:"
+      },
+      "update": {
+        "title": "Мультичейнова прив'язка потребує оновлення",
+        "subtitle": "Натисніть «Оновити», щоб продовжити використання мультичейнових функцій Fast Wallet з MetaMask!"
+      },
+      "connectMetaMask": "Підключити MetaMask",
+      "andMore": "...та багато іншого",
+      "snapInstalledToast": "Встановлено Multichain MetaMask Snap для Fast Wallet ",
+      "snapUninstalledToast": "Fast Wallet Multichain MetaMask Snap не встановлено",
+      "dontAskAgain": "Не запитуйте більше",
+      "multiAccountUnsupported": "Для цього ланцюжка не підтримується багатоакаунтність за допомогою прив'язки Multichain Snap на MetaMask"
+    },
+    "coinbaseQR": {
+      "name": "Підключити Coinbase "
+    },
+    "metaMaskSnapConfirm": {
+      "title": "Встановити Multichain Snap",
+      "updateTitle": "Оновлення Мультичейн прив'язки",
+      "warningExperimental": "Multichain Snap у Fast Wallet - це нова, експериментальна функція, яка надається \"як є\"",
+      "warningBackup": "Переконайтеся, що ви створили резервну копію початкової фрази MetaMask. Будь-які кошти, які ви відправляєте в не-EVM-ланцюги за допомогою цієї прив'язки, будуть спрямовані на обліковий запис за замовчуванням, який ви створили в MetaMask.",
+      "agreeIntro": "Перш ніж продовжити, будь ласка, прочитайте наступне:",
+      "agreeItem1": "Апаратні гаманці - це <strong>НЕ</strong> підтримують",
+      "agreeItem2": "Для додаткових ланцюжків, які надає Fast Wallet Multichain Snap, підтримується лише обліковий запис №1 у MetaMask",
+      "agreeItem3": "Щоб використовувати існуючі ланцюжки Ethereum, надані MetaMask, ви повинні підключити обліковий запис №1 до Fast Wallet в MetaMask",
+      "agreeItem4": "Увімкнувши багатоланцюгову прив'язку Fast Wallet, ви визнаєте, що використовуєте її на свій страх і ризик",
+      "readAndUnderstood": "Я ознайомився та зрозумів",
+      "seedBackedUp": "Я створив резервну копію своєї сід фрази MetaMask",
+      "acceptInstall": "Підтвердити та встановити",
+      "acceptUpdate": "Підтвердити & Оновити"
+    },
+    "coinbase": {
+      "errors": {
+        "unknown": "Виникла несподівана помилка при взаємодії з Coinbase",
+        "connectFailure": "Не вдається підключити гаманець Coinbase",
+        "multipleWallets": "Знайдений провайдер Ethereum не є Coinbase. У вас встановлено декілька гаманців?"
+      },
+      "connect": {
+        "header": "Під'єднати Coinbase",
+        "body": "Натисніть Під'єднати та увійдіть до Coinbase у спливаючому вікні",
+        "button": "Під'єднати"
+      },
+      "failure": {
+        "body": "Не вдається підключити гаманець Coinbase"
+      }
+    },
+    "walletConnect": {
+      "errors": {
+        "unknown": "Виникла несподівана помилка при взаємодії з WalletConnect",
+        "connectFailure": "Не вдається під'єднати гаманець WalletConnect"
+      },
+      "connect": {
+        "header": "Під'єднати WalletConnect",
+        "body": "Натисніть \"Під'єднати\" та виберіть WalletConnect у спливаючому вікні",
+        "button": "Під'єднати"
+      },
+      "failure": {
+        "body": "Не вдається під'єднати гаманець WalletConnect"
+      }
+    },
+    "shapeShift": {
+      "load": {
+        "error": {
+          "delete": "Не вдається видалити гаманець, вибачте.",
+          "noWallet": "У вас немає збережених гаманців",
+          "pair": "Не вдається під'єднати гаманець",
+          "fetchingWallets": "Виникла помилка під час отримання гаманців."
+        },
+        "header": "Збережені гаманці",
+        "body": "Завантажуємо збережені гаманці... Введіть пароль, коли з'явиться відповідний запит.",
+        "button": "Продовжити",
+        "forgetWallet": "Забути гаманець",
+        "confirmForget": "Ви впевнені, що хочете забути %{wallet}?",
+        "confirmForgetBody": "Ви не зможете отримати доступ до свого гаманця, якщо не створили його резервну копію."
+      },
+      "import": {
+        "header": "Імпортувати гаманець",
+        "keystoreHeader": "Імпортуйте ваше keystore гаманець ",
+        "body": "Введіть або вставте свою секретну фразу відновлення малими літерами без ком і цифр, залишаючи між словами один пробіл.",
+        "button": "Далі",
+        "secretRecoveryPhraseError": "Введіть свою секретну фразу відновлення з одним пропуском між словами. Не використовуйте коми, крапки та інші додаткові символи.",
+        "secretRecoveryPhraseRequired": "Потрібна секретна фраза відновлення",
+        "secretRecoveryPhraseTooShort": "Секретна фраза відновлення занадто коротка",
+        "dragAndDrop": "Перетягніть або виберіть файл",
+        "keystoreImportBody": "Імпортуйте файл, натиснувши кнопку Огляд або перетягнувши його нижче.",
+        "importKeystore": "Імпортувати Keystore",
+        "invalidKeystorePassword": "Неправильний пароль до keystore "
+      },
+      "password": {
+        "header": "Створити новий пароль",
+        "body": "Введіть надійний пароль для шифрування імпортованого гаманця. Таким чином ви отримаєте доступ до свого гаманця.",
+        "warning": "Примітка: Якщо ви забудете свій пароль, Fast Wallet не допоможе вам відновити його.",
+        "button": "Далі",
+        "connect": "Під'єднатися до іншого гаманця"
+      },
+      "create": {
+        "header": "Ваша секретна фраза відновлення",
+        "body": "Запишіть ці 12 слів і надійно зберігайте їх в автономному режимі. Ця фраза з 12 слів використовується для відновлення приватних ключів вашого гаманця.",
+        "button": "Далі",
+        "hideWords": "Приховати слова",
+        "showWords": "Показувати слова"
+      },
+      "start": {
+        "header": "Гаманець Fast Wallet ",
+        "selectHeader": "Імпортувати гаманець",
+        "keystoreHeader": "Гаманець Keystore ",
+        "body": "Ви можете мати декілька гаманців Fast Wallet. Ви можете завантажити гаманець, імпортувати гаманець із секретної фрази відновлення або створити новий гаманець.",
+        "selectBody": "Імпортуйте гаманець за допомогою секретної фрази відновлення або завантаживши файл сховища ключів.",
+        "import": "Імпортувати гаманець",
+        "secretRecoveryPhrase": "Секретна фраза відновлення",
+        "twelveWordSeedPhrase": "Початкова фраза з 12 слів",
+        "keystore": "Keystore",
+        "create": "Створити новий гаманець",
+        "load": "Збережені гаманці",
+        "importKeystore": "Імпорт файлу Keystore"
+      },
+      "success": {
+        "encryptingWallet": "Шифрування гаманця... якщо ваш браузер пропонує зберігати дані в постійному сховищі, будь ласка, натисніть \"Дозволити\".",
+        "header": "Гаманець під'єднано",
+        "success": "Тепер ви можете закрити це вікно.",
+        "error": "Виникла помилка при підключенні вашого гаманця"
+      },
+      "testPhrase": {
+        "header": "Підтвердіть свою секретну фразу відновлення",
+        "button": "Далі"
+      },
+      "rename": {
+        "header": "Перейменуйте мій гаманець",
+        "walletName": "Новий псевдонім для вашого гаманця",
+        "body": "Введіть новий нікнейм гаманця і пароль для розшифрування %{name}.",
+        "mobileBody": "Введіть новий нікнейм вашого гаманця.",
+        "button": "Далі",
+        "confirmDelete": "Ви впевнені, що хочете видалити псевдонім цього гаманця?",
+        "success": "Гаманець успішно перейменовано",
+        "error": {
+          "empty": "Назва гаманця не може бути порожньою"
+        }
+      },
+      "delete": {
+        "header": "Видалити мій гаманець",
+        "body": "Введіть пароль, щоб видалити %{name}.",
+        "confirmDelete": "Підтвердити",
+        "success": "Гаманець успішно видалено"
+      },
+      "legacy": {
+        "deprecatedWarning": "Логін для входу в Fast Wallet застарів",
+        "learnMore": "Дізнатися більше",
+        "alreadySavedConfirm": "Я підтверджую, що моя секретна фраза відновлення вже надійно збережена в резервній копії.",
+        "mobileWalletTitle": "Мобільний гаманець Fast Wallet",
+        "importInformations": "Щоб продовжити користуватися мобільним гаманцем Fast Wallet, вам потрібно буде його імпортувати.",
+        "importWallet": "Імпортувати гаманець",
+        "haveMobileWallet": "Маєте мобільний гаманець Fast Wallet?",
+        "loginWithAccount": "Увійдіть за допомогою облікового запису Fast Wallet",
+        "loginInformations": "Введіть адресу електронної пошти та пароль, які ви використовуєте для входу в мобільний додаток Fast Wallet.",
+        "loginSuccess": "Авторизація пройдена успішно",
+        "emailAddress": "Адреса електронної пошти",
+        "password": "Пароль",
+        "emailRequired": "Email обов'язковий",
+        "invalidEmail": "Email невірний",
+        "invalidCaptcha": "Невірно введено капчу",
+        "captchaRequired": "Потрібно ввести капчу",
+        "tooManyAttempts": "Занадто багато спроб, будь ласка, спробуйте пізніше.",
+        "invalidLogin": "Неправильний логін",
+        "noWallet": "Не вдалося знайти гаманець Fast Wallet для входу в систему. Якщо ви вважаєте, що це повідомлення є помилковим, зверніться до служби підтримки Fast Wallet.",
+        "decryptionError": "Щось пішло не так при розшифровці вашого гаманця.",
+        "twoFactorAuthentication": "Двофакторна авторизація",
+        "twoFactorPlaceholder": "6-ти значний код",
+        "twoFactorRequired": "Потрібна 2FA",
+        "invalidTwoFactor": "6-ти значний код є невірним",
+        "twoFactorDescription": "Для вашого облікового запису ввімкнено двофакторну авторизацію. Будь ласка, введіть код з вашого додатку для авторизації."
+      },
+      "onboarding": {
+        "skip": "Пропустити",
+        "shapeshiftWallet": "Гаманець Fast Wallet",
+        "createNewWallet": "Створити новий гаманець",
+        "shapeshiftNative": "Fast Wallet Wallet",
+        "addNewWallet": "Додати новий гаманець",
+        "comingFromThorswap": "Це з THORSwap?",
+        "importExisting": "Імпортувати існуючі",
+        "importFromKeystore": "Імпорт зі keystore",
+        "whatIsShapeshiftWallet": "Що таке Fast Wallet Гаманець?",
+        "yourDecentralizedGateway": "Ваш шлях до децентралізації. Торгуйте та заробляйте Bitcoin, Ethereum, Solana та інші з єдиного безпечного гаманця.",
+        "crossChainFreedom": "Свобода перехресних ланцюжків. Доступ до найкращих курсів на декількох децентралізованих біржах, без посередників.",
+        "selfCustody": {
+          "title": "Ваш гаманець Fast Wallet - це самозахист",
+          "subTitle": "Ви володієте ключами, і тільки ви маєте доступ до нього.",
+          "body": "Гаманець з функцією самозахисту означає, що ви є його власником, і тільки ви маєте доступ до своїх коштів. Ваша секретна фраза для відновлення - це ваш ключ до нього. Ніхто не зможе заблокувати вам доступ до ваших коштів.",
+          "cta": "Далі"
+        },
+        "multiChain": {
+          "title": "Одночасно підтримується кілька мереж",
+          "subTitle": "Вам ніколи не доведеться перемикати мережу в гаманці, він працює з кожною мережею безперебійно.",
+          "body": "Коли в Fast Wallet додається нова мережа, ваш гаманець автоматично підтримує його.",
+          "cta": "Далі"
+        },
+        "easyToUse": {
+          "title": "Він простий у використанні!",
+          "subTitle": "За допомогою гаманця Fast Wallet ви можете:",
+          "trackBalance": "Відстежувати свої баланси",
+          "sendReceive": "Надсилати/отримувати криптовалюту",
+          "buyCrypto": "Купити криптовалюту",
+          "tradeAssets": "Торговати активами",
+          "earnYield": "Заробляти на своїх активах, що простоюють",
+          "cta": "Купити криптовалюту",
+          "secondaryCta": "Перейти до моєї інформаційної панелі"
+        }
+      }
+    },
+    "selectModal": {
+      "header": "Під'єднати гаманець",
+      "body": "Під'єднуючи гаманець, ви погоджуєтеся з Умовами надання послуг Fast Wallet і підтверджуєте, що прочитали та зрозуміли відмову від відповідальності Fast Wallet.",
+      "footer": "Не маєте гаманця?",
+      "create": "Створити",
+      "or": "або",
+      "import": "Імпортувати",
+      "aWallet": "гаманець"
+    },
+    "walletConnectV2": {
+      "start": {
+        "header": "Wallet Connect V2",
+        "load": "Збережені підключення",
+        "create": "Підключити новий гаманець"
+      },
+      "load": {
+        "header": "Збережені підключення",
+        "confirmForget": "Ви впевнені, що хочете забути %{connection}?",
+        "error": {
+          "delete": "Не вдалося видалити ваш гаманець, вибачте.",
+          "noWallet": "У вас немає збережених гаманців",
+          "pair": "Не вдається створити пару з гаманцем"
+        }
+      }
+    },
+    "create": {
+      "header": "Дайте своєму гаманцю ім'я",
+      "subHeader": "Оберіть нікнейм для свого гаманця",
+      "walletName": "Мій новий гаманець",
+      "saveLocally": "Ваш нікнейм зберігається локально на вашому пристрої.",
+      "visibleToYou": "Це буде видно лише вам.",
+      "button": "Продовжити"
+    },
+    "keepSafe": {
+      "headerStart": "Тримайте свою",
+      "headerSecret": "Секретну",
+      "headerEnd": "Фразу Відновлення в Безпеці",
+      "subHeader": "Безпека вашої секретної фрази відновлення має вирішальне значення.",
+      "description": "Ставтеся до своєї секретної фрази відновлення як до найціннішого майна - завжди тримайте її в безпеці. Менеджер паролів - це чудовий захист, але записувати слова ще краще.",
+      "bulletPoints": {
+        "share": "Не діліться нею ні з ким іншим",
+        "lose": "Якщо ви її втратите, ми не зможемо її відновити"
+      },
+      "button": "Я розумію."
+    },
+    "manualBackup": {
+      "header": "Захистіть свій гаманець",
+      "subHeader": "Зберігайте свою секретну фразу відновлення в безпечному місці, яке контролюєте тільки ви.",
+      "copyToClipboard": "Скопіювати в буфер обміну",
+      "copied": "Скопійовано!",
+      "nextStep": "Далі вас попросять підтвердити позиції певних слів у вашій секретній фразі відновлення.",
+      "button": "Продовжуйте підтверджувати",
+      "success": {
+        "title": "Ти з нами.",
+        "description": "Ви підтвердили свою секретну фразу відновлення. Обов'язково зберігайте її в надійному місці - це єдиний спосіб відновити ваш гаманець.",
+        "viewWallet": "Переглянути гаманець"
+      }
+    }
+  },
+  "graph": {
+    "timeControls": {
+      "1H": "1г",
+      "24H": "24г",
+      "1W": "1Т",
+      "1M": "1M",
+      "1Y": "1Р",
+      "all": "Весь час"
+    }
+  },
+  "assets": {
+    "assetDetails": {
+      "assetHeader": {
+        "balance": "Залишок",
+        "price": "Ціна",
+        "marketCap": "Ринкова капіталізація",
+        "24HrVolume": "24-годинний обсяг",
+        "dayChange": "Денна зміна",
+        "aboutAsset": "Про %{asset}",
+        "SegwitP2sh": "Segwit",
+        "SegwitNative": "Segwit Native",
+        "P2pkh": "Legacy",
+        "SegwitNativeTooltip": "Рекомендовано для більшості користувачів. Використовуйте інші адреси, тільки якщо знаєте, для чого вони призначені",
+        "btcFormat": "Формат BTC",
+        "assetUnavailable": "Ринкових даних по цьому активу поки що немає. Ми працюємо над цим, зачекайте!",
+        "customAsset": "Це імпортований актив. Ринкові дані можуть бути неточними.",
+        "loading": "Отримуємо цінову історію, почекайте...",
+        "maxTotalSupply": "Максимальна загальна пропозиція",
+        "availableSupply": "Доступна пропозиція",
+        "marketData": "Ринкові дані"
+      },
+      "assetDescription": {
+        "showMore": "Показати більше",
+        "showLess": "Показувати менше"
+      },
+      "assetHistory": {
+        "transactionHistory": "Історія транзакцій",
+        "recentTransactions": "Останні транзакції",
+        "emptyTransactions": "Тут будуть відображатися транзакції."
+      },
+      "assetAccounts": {
+        "account": "Аккаунт",
+        "assetAllocation": "Розподіл активів",
+        "allocation": "Розподіл",
+        "amount": "Сума",
+        "value": "Значення"
+      }
+    },
+    "assetCards": {
+      "assetActions": {
+        "buy": "Купити",
+        "sell": "Продати",
+        "trade": "Обмін"
+      },
+      "equity": "Капітал",
+      "accountTokens": "Токени на аккаунті",
+      "relatedAssets": "Пов'язані активи",
+      "showTokens": "Показати токени (%{amount})",
+      "hideTokens": "Приховати токени (%{amount})",
+      "underlyingAssets": "Основні активи",
+      "rewards": {
+        "farmingRewards": "Винагороди за фармінг",
+        "currentRewards": "Поточні винагороди",
+        "currentAPY": "Поточний APY",
+        "yourRewards": "Ваші винагороди",
+        "currentAPYLabel": "Поточний APY для ваших винагород",
+        "claimRewards": "Отримати Винагороди"
+      },
+      "accounts": "Аккаунти",
+      "stakingVaults": "Стейкінг та Сховища",
+      "stakingBody": "Отримуйте пасивний дохід, стейкаючи свої активи або вклавши їх у DeFi-стратегію.",
+      "pools": "Пули"
+    }
+  },
+  "accounts": {
+    "accounts": "Аккаунти",
+    "selectAccount": "Виберіть Аккаунт",
+    "addAccount": "Додати акаунт",
+    "accountNumber": "Аккаунт #%{accountNumber}",
+    "accountChain": "Мережа акаунту",
+    "selectChain": "Виберіть мережу, для якої ви бажаєте створити обліковий запис.",
+    "requiresPriorTxHistory": "Ви можете додати новий акаунт тільки в тому випадку, якщо існуючий(і) акаунт(и) має(ють) попередню історію транзакцій",
+    "newAccountAdded": "Новий %{name} Акаунт додано",
+    "youCanNowUse": "Тепер ви можете користуватися %{name} Акаунт #%{accountNumber}",
+    "showAssets": "Показати активи",
+    "hideAssets": "Приховати активи",
+    "viewAccount": "Переглянути акаунти",
+    "expandAccount": "Розширити рахунок"
+  },
+  "accountManagement": {
+    "menuTitle": "Керування акаунтами",
+    "manageAccounts": {
+      "title": "Керування акаунтами",
+      "description": "Це мережі, які ви підключили, і кількість акаунтів, які ви імпортували.",
+      "emptyList": "У вас ще немає підключених акаунтів. Додайте ланцюжок, щоб почати.",
+      "addChain": "Додати мережу",
+      "addAnotherChain": "Додати іншу мережу"
+    },
+    "selectChain": {
+      "title": "Вибрати мережу",
+      "description": "Щоб побачити залишки на кожній мережі, вам потрібно підключити кожну мережу і вибрати рахунки для імпорту.",
+      "searchChains": "Шукати за назвою"
+    },
+    "importAccounts": {
+      "title": "Імпорт %{chainNamespaceDisplayName} Облікових записів",
+      "description": "Виберіть облікові записи, які ви хочете імпортувати, зі списку нижче.",
+      "import": "Імпортувати",
+      "loadMoreDisabled": "Цей гаманець не підтримує кілька акаунтів для одного ланцюжка."
+    }
+  },
+  "ledgerOpenApp": {
+    "title": "Відкрити %{appName} додаток",
+    "description": "Щоб продовжити, вам потрібно відкрити додаток %{appName} на вашому пристрої Ledger.",
+    "devicePrompt": "Пристрій підкаже вам усі необхідні кроки для завершення поточної дії."
+  },
+  "loremIpsum": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut sed lectus efficitur, iaculis sapien eu, luctus tellus. Maecenas eget sapien dignissim, finibus mauris nec, mollis ipsum. Donec sodales sit amet felis sagittis vestibulum. Ut in consectetur lacus. Suspendisse potenti. Aenean at massa consequat lectus semper pretium. Cras sed bibendum enim. Mauris euismod sit amet dolor in placerat.",
+  "transactionHistory": {
+    "transactionHistory": "Історія транзакцій",
+    "recentTransactions": "Останні транзакції",
+    "filter": "Фільтр",
+    "filters": {
+      "filters": "Фільтри",
+      "resetFilters": "Скинути фільтри",
+      "to": "до",
+      "categories": "Категорії",
+      "dayRange": "Денний діапазон",
+      "10days": "10 днів",
+      "30days": "30 днів",
+      "90days": "90 днів",
+      "send": "Надіслані",
+      "trade": "Торгівля",
+      "receive": "Отримані",
+      "custom": "Нестандартні",
+      "apply": "Подати заявку"
+    },
+    "downloadCSV": "Завантажити CSV",
+    "csv": {
+      "fileName": "Історія транзакцій Fast Wallet",
+      "txid": "ID транзакції",
+      "type": "тип транзакції",
+      "timestamp": "Часовий діапазон",
+      "status": "Статус",
+      "minerFee": "Комісія майнерам",
+      "minerFeeCurrency": "Валюта комісії майнерам",
+      "inputAmount": "Сума вкладу",
+      "inputCurrency": "Валюта платежу",
+      "inputAddress": "Адреса введення",
+      "outputAmount": "Сума виводу",
+      "outputCurrency": "Вихідна валюта",
+      "outputAddress": "Вихідний адрес"
+    },
+    "transactionTypes": {
+      "Send": "Надіслані",
+      "Receive": "Отримані",
+      "Trade": "Торгівля",
+      "Swap": "Обмін",
+      "Refund": "Повернення коштів"
+    },
+    "assets": "Активи",
+    "txid": "ID транзакції",
+    "fee": "Комісія",
+    "youSent": "Ви надіслали",
+    "youReceived": "Ви отримали",
+    "sentTo": "Надіслати на %{address}",
+    "receivedFrom": "Отримано від %{address}",
+    "orderRoute": "Маршрут виконання замовлення",
+    "status": "Статус",
+    "transactionType": "Тип транзакції",
+    "minerFee": "Комісія майнерам",
+    "approvalAmount": "Затверджена сума",
+    "unknownType": "Транзакція",
+    "date": "Дата",
+    "from": "Від",
+    "to": "До",
+    "for": "за",
+    "transfers": "Перекази",
+    "today": "Сьогодні",
+    "yesterday": "Вчора",
+    "thisWeek": "Цього тижня",
+    "thisMonth": "Цього місяця"
+  },
+  "plugins": {
+    "foxPage": {
+      "buyAssetOnCoinbase": "Купити %{assetSymbol} на Coinbase",
+      "totalFoxValue": "Загальна вартість Fox",
+      "foxToken": "Fast Wallet %{assetSymbol} Токен",
+      "foxDescription": "З 2019 року наш токен FOX, що змінює форму, пропонує користувачам постійно зростаючий світ можливостей та переваг. Сьогодні наш токен управління ERC-20 не тільки дозволяє вам впливати на майбутнє Fast Wallet за допомогою свого голосу, але і відкриває перед вами всесвіт інвестиційних можливостей, що постійно розширюється. Інвестуйте, відстежуйте та керуйте своїми активами FOX тут.",
+      "getAsset": "Отримати %{assetSymbol}",
+      "trade": "Обмін",
+      "receive": "Отримати",
+      "mainStakingTitle": "Стейкінг токена %{assetSymbol} ",
+      "mainStakingDescription": "Використовуйте свій FOX для роботи в односторонніх контрактах зі стейкінгом, щоб заробити винагороду FOX. (FOX все ще може використовуватися в управлінні під час стейкінгу, але в іншому випадку він заблокований у контракті під час стейкінгу).",
+      "tvl": "TVL",
+      "currentApy": "Поточний APY",
+      "balance": "Баланс",
+      "getStarted": "Почати роботу",
+      "manage": "Керувати",
+      "currentPrice": "Поточна ціна",
+      "tradingUnavailable": "%{assetSymbol} ще не продається на Fast Wallet. Ви можете обміняти %{assetSymbol} на ElasticSwap.",
+      "tradeOnElasticSwap": "Торгуйте %{assetSymbol} на ElasticSwap",
+      "otherOpportunitiesTitle": {
+        "FOX": "Інші можливості",
+        "FOXy": "Можливості"
+      },
+      "otherOpportunitiesDescription": {
+        "FOX": "Відкрийте для себе безліч можливостей для забезпечення ліквідності, фармінгу, кредитування та запозичення. Клацніть на посилання \"Почати роботу\" нижче, щоб відвідати зовнішні сайти, які вас цікавлять, щоб дізнатися більше — і змусити ваш FOX працювати на вас.",
+        "FOXy": "Швидко і легко купуйте FOXy, перший в індустрії обернутий токен DAO, який пропонує як прибутковість, так і винагороду за прибуток."
+      },
+      "liquidityPools": "Пули ліквідності",
+      "farming": "Фармінг",
+      "borrowingAndLending": "Позики та кредитування",
+      "governanceTitle": "Управління",
+      "governanceDescription": "Як власник FOX, ви можете мати право голосу в майбутньому Fast Wallet. Нижче наведені активні або нещодавно прийняті пропозиції DAO, за які проголосували власники токенів.",
+      "seeAllProposals": "Переглянути всі пропозиції",
+      "availableToTradeOn": "Доступно для торгівлі на",
+      "dex": "DEX",
+      "centralized": "Централізований",
+      "dappBack": {
+        "title": "✨Отримай винагороду від FOX + більше! ✨",
+        "body": "Отримуйте винагороди FOX, виконуючи завдання на DappBack",
+        "cta": "Запустити DappBack"
+      }
+    },
+    "analytics": {
+      "optInModal": {
+        "title": "Допоможіть нам покращити Fast Wallet",
+        "description": "Fast Wallet хотів би збирати дані про використання, щоб краще зрозуміти, як наші користувачі взаємодіють з додатком. Ці дані будуть використовуватися для постійного поліпшення зручності використання нашого продукту.",
+        "actionsSentence": "Fast Wallet НЕ буде...",
+        "noThanks": "Ні, дякую, переведіть мене в приватну версію",
+        "sendEvents": "Надсилати анонімні повідомлення про кліки та переглядів сторінок",
+        "neverCollectPersonalInformations": "збирати ключі, адреси, транзакції, баланси або будь-яку особисту інформацію ",
+        "neverCollectIp": "зберігати вашу повну IP-адресу",
+        "neverSellData": "продавати дані з метою отримання прибутку"
+      }
+    },
+    "walletConnectToDapps": {
+      "errors": {
+        "errorConnectingToDapp": "Помилка підключення до dApp",
+        "pairingAlreadyExists": "Для цієї URL-адреси вже було створено пару. Будь ласка, спробуйте іншу URL-адресу WalletConnect."
+      },
+      "header": {
+        "connectDapp": "Підключити dApp",
+        "connectAnotherDapp": "Підключити іншу dApp",
+        "connectedDapp": "Підключені dApp(и)",
+        "staleDapp": "Застарілі dApp(и)",
+        "menu": {
+          "disconnect": "Від'єднати",
+          "reconnect": "Перепідключитися",
+          "addresses": "Адреси",
+          "address": "Адреса",
+          "connected": "Підключено",
+          "networks": "Мережа(і)",
+          "unsupportedNetwork": "Непідтримувана мережа",
+          "expiry": "Кінець сесії"
+        },
+        "multipleSessionsConnected": "%{count} dApps підключено",
+        "clickToManage": "Натисніть, щоб налаштувати"
+      },
+      "modal": {
+        "title": "WalletConnect",
+        "ethereum": "Ethereum",
+        "connectAll": "Підключити всі акаунти",
+        "signMessage": {
+          "signingFrom": "Підпис Від",
+          "requestFrom": "Запит від",
+          "message": "Повідомлення",
+          "description": "Вам необхідно буде підтвердити підписання цього повідомлення за допомогою підключеного гаманця.",
+          "confirm": "Підтвердити",
+          "reject": "Відхилити",
+          "messageData": "Інформація про повідомлення",
+          "domain": "Домен",
+          "memo": "Memo",
+          "messages": "Повідомлення",
+          "noMessages": "Немає повідомлень",
+          "sequence": "Послідовність",
+          "accountNumber": "Номер рахунку",
+          "chainId": "Chain ID",
+          "authInfo": "Auth info",
+          "body": "Тіло",
+          "comingSoon": "Незабаром ..."
+        },
+        "sendTransaction": {
+          "sendingFrom": "Надсилання від",
+          "sendingTo": "Відправлення на адресу",
+          "interactingWith": "Взаємодіяти з",
+          "amount": "Сума",
+          "contractInteraction": {
+            "title": "Взаємодія з контрактами",
+            "sendingEth": "Надсилання ETH",
+            "data": "Вихідні дані (у шістнадцятковому коді)"
+          },
+          "advancedParameters": {
+            "title": "Додаткові параметри",
+            "alert": "Тільки для досвідчених користувачів. Зміна цих налаштувань може призвести до зависання транзакцій.",
+            "nonce": {
+              "title": "Nonce",
+              "placeholder": "Nonce...",
+              "tooltip": "Кількість транзакцій, відправлених з даної адреси. Тільки для досвідчених користувачів."
+            },
+            "gasLimit": {
+              "title": "Ліміт газу",
+              "placeholder": "Ліміт газу..",
+              "tooltip": "Ліміт газу — це максимальна кількість газу, яку користувач може спожити для проведення транзакції."
+            }
+          },
+          "estGasCost": "Орієнтовна вартість газу",
+          "description": "Ви збираєтеся створити транзакцію і повинні будете підтвердити її за допомогою підключеного гаманця."
+        },
+        "signTransaction": {
+          "description": "Ви збираєтеся підписати транзакцію і повинні будете підтвердити її за допомогою підключеного гаманця."
+        },
+        "connect": {
+          "title": "Підключіть свій гаманець до dApp через WalletConnect і запускайте транзакції",
+          "howTo": "Як підключитися до dApp?",
+          "linkPlaceholder": "QR-код або посилання для підключення",
+          "connect": "Підключитися",
+          "connectionError": "Не вдається з'єднатися з наданим URI.",
+          "invalidUri": "Неправильний URI",
+          "v1UriUnsupported": "URI WalletConnect V1 не ввімкнено",
+          "v2UriUnsupported": "URI WalletConnect V2 не ввімкнено",
+          "disclaimerBody": "Fast Wallet не може гарантувати безпеку сторонніх додатків. Використовуючи WalletConnect, ви берете на себе повну відповідальність за будь-які ризики."
+        },
+        "sessionProposal": {
+          "dAppInfo": "Інформація про dApp",
+          "permissions": "Необхідні дозволи",
+          "optionalPermissions": "Додаткові дозволи",
+          "accountSelection": "Виберіть акаунти",
+          "unsupportedChain": "Непідтримуваний ланцюжок імен у пропозиції сеансу.",
+          "methods": "Способи",
+          "events": "Події",
+          "selectedAccounts": "Вибрані акаунти",
+          "permissionMessage": "Будь ласка, оберіть принаймні один рахунок для кожного ланцюжка.",
+          "optionalPermissionMessage": "Наступні дозволи є необов'язковими."
+        }
+      },
+      "registry": {
+        "availableDapps": "Доступні dApps",
+        "getStarted": "Початок роботи",
+        "learnMore": "Дізнатися більше",
+        "banner": {
+          "title": "Підключіться до більш ніж 300+ dApps",
+          "subtitle": "Підключіть свій гаманець до dApp через WalletConnect та здійснюйте транзакції"
+        },
+        "emptyStateDescription": "Спробуйте відкоригувати пошуковий запит і спробуйте ще раз.",
+        "pageInput": {
+          "label": "%{current} від %{total}",
+          "nextPage": "Наступна сторінка",
+          "prevPage": "Попередня сторінка"
+        }
+      }
+    }
+  },
+  "gasInput": {
+    "duration": {
+      "slow": "~ 10 мін",
+      "average": "~ 3 мін",
+      "fast": "~ 3 сек"
+    },
+    "estGasCost": "Приблизна Вартість газу",
+    "gasPrice": {
+      "label": "Ціна газу",
+      "tooltip": "Сума, яку ви бажаєте сплатити за одиницю газу як винагороду майнеру або валідатору"
+    },
+    "base": {
+      "label": "Базова комісія",
+      "tooltip": "Базова плата встановлюється мережею і змінюється кожні 13-14 секунд в залежності від попиту. Встановіть максимальну ціну (без урахування плати за пріоритет) у gwei, яку ви готові заплатити за кожну одиницю газу."
+    },
+    "priority": {
+      "label": "Плата за пріоритет",
+      "tooltip": "Плата за пріоритет - це необов'язкова надбавка, яка стимулює виробників блоків надавати пріоритет вашій транзакції. Встановіть плату за пріоритет у gwei, яку ви бажаєте сплатити за кожну одиницю газу."
+    },
+    "custom": "Спеціальний"
+  },
+  "promo": {
+    "onRamper": {
+      "title": "Купуйте криптовалюту без KYC",
+      "body": "Купуйте до $1 000 за допомогою Apple Pay",
+      "cta": "Купити зараз"
+    },
+    "savers": {
+      "title": "Отримуйте винагороди за свої %{asset}",
+      "body": "Стейкінг в сховищі заощаджень \"Торчейн\". Без блокування.",
+      "cta": "Поповнити рахунок зараз"
+    }
+  },
+  "avatar": {
+    "modal": {
+      "title": "Встановити новий аватар",
+      "restoreDefault": "Відновити налаштування за замовчуванням"
+    }
+  },
+  "lending": {
+    "lending": "Кредитування",
+    "repaymentAvailable": "Доступне погашення",
+    "repaymentUnavailable": "Погашення ще не доступне",
+    "daysUntilRepayment": "%{numDays} днів до погашення",
+    "repaymentDays": "%{numDays} днів",
+    "lendingBody": "Перелік усіх пулів, які можна позичити під нульову відсоткову ставку та з нульовою ліквідацією.",
+    "collateralValue": "Вартість застави",
+    "collateralValueDescription": "Поточна вартість вашого активу, що використовується як застава",
+    "debtValue": "Сума боргу",
+    "loanToValue": "Кредит до капіталу",
+    "availablePools": "Доступні пули",
+    "pool": "Пул",
+    "poolDepth": "Обсяг пулу",
+    "poolDepthDescription": "Здоров'я пулу",
+    "status": "Статус",
+    "statusDescription": "Статус пулу",
+    "totalDebtBalance": "Загальний залишок боргу",
+    "totalDebtBalanceDescription": "Кумулятивний залишок заборгованості в кредитному пулі",
+    "totalCollateral": "Загальна сума застави",
+    "totalCollateralDescription": "Загальна сума застави, доданої до кредитного пулу",
+    "estCollateralizationRatio": "Приблизний коефіцієнт забезпечення",
+    "estCollateralizationRatioDescription": "Наразі діє фіксований коефіцієнт забезпечення на рівні 200%. У майбутньому динамічний коефіцієнт буде балансувати між максимальним та мінімальним КЗ, виходячи з ринкових умов.",
+    "collateralizationRatio": "коефіцієнт забезпечення",
+    "totalBorrowers": "Всього позичальників",
+    "totalBorrowersDescription": "Кількість позичальників, які беруть участь",
+    "myLoanInformation": "Інформація про мій кредит",
+    "loanInformation": "Короткий огляд кредиту",
+    "poolInformation": "Інформація про пул",
+    "collateralBalance": "Баланс застави",
+    "collateralBalanceDescription": "Загальна сума вашого активу, що наразі перебуває у заставі",
+    "debtBalance": "Залишок боргу",
+    "debtBalanceDescription": "Загальна сума заборгованості за цим кредитом",
+    "repaymentLock": "Блокування виплат",
+    "repaymentLockDescription": "Мінімальний термін, протягом якого ви можете погасити кредит",
+    "receiveCollateral": "Сума застави, яку ви отримаєте назад",
+    "borrow": "Позичити",
+    "repay": "Погасити",
+    "repayAmount": "Сума до погашення",
+    "unlocked": "Розблоковано",
+    "unlockedCollateral": "Розблокована застава",
+    "depositAsset": "Внести %{asset}",
+    "switchAssets": "Переключити активи",
+    "backToLending": "Назад до кредитування",
+    "outstandingDebt": "Непогашена заборгованість",
+    "outstandingDebtDescription": "Сума застави, яку ви взяли в борг",
+    "collateral": "Забезпечення",
+    "debt": "Борг",
+    "healthy": "Глибина оптимальна, кредити ефективні.",
+    "caution": "Глибина помірна, очікуйте деякого прослизання вашої позики",
+    "risky": "Глибина низька, ймовірне високе прослизання вашої позики.",
+    "confirmAndBorrow": "Підтвердити та позичити",
+    "confirmAndRepay": "Підтвердити та погасити",
+    "borrowAgain": "Позичте ще раз",
+    "repayAgain": "Погасити ще раз",
+    "transactionInfo": "Підсумки транзакції",
+    "repayNoticeTitle": "Зачекайте!",
+    "repayNoticeCta": "Я розумію",
+    "repayNotice": "Щоб отримати заставу, вам потрібно буде погасити 100% боргу.",
+    "feesNotice": "Комісії, що виникли у зв'язку із заставою, ви отримаєте назад після погашення 100% вашого боргу",
+    "refetchQuote": "Refetch Quote",
+    "haltedAlert": "Сервіси THORFi (Lending, Savers та RUNEPool) наразі призупинені на THORChain. Приносимо вибачення за тимчасові незручності.",
+    "faq": {
+      "title": "Поширенні запитання",
+      "lending": {
+        "title": "Що таке THORCHCHain кредитування?",
+        "body": "Кредитування дозволяє користувачам вносити власну заставу, а потім створювати борг за коефіцієнтом забезпечення (CR). Борг завжди деномінований у доларах США (так званий TOR), незалежно від того, який актив L1 отримує користувач"
+      },
+      "borrowing": {
+        "title": "Як працює позика?",
+        "body": "Позики в THORChain передбачають використання ваших депонованих активів в якості застави для отримання кредиту. Кредит деномінований в доларах США (TOR) і може бути отриманий в різних активах L1. Завдяки динамічному коефіцієнту забезпечення ви можете гнучко позичати, не турбуючись про відсотки або ліквідацію"
+      },
+      "repayments": {
+        "title": "Як відбувається погашення?",
+        "body": "Погашення в THORchain є гнучким, що дозволяє вам погашати борг у будь-який час після закінчення терміну дії блокування і будь-яким активом, який потім конвертується в TOR. Сума погашення вираховується з балансу вашого боргу, а пропорційне забезпечення повертається вам після повного погашення."
+      }
+    },
+    "errors": {
+      "repaymentsHalted": "Виплати тимчасово припинені.",
+      "borrowingHalted": "Запозичення тимчасово призупинено.",
+      "repaymentsDisabled": "Погашення тимчасово відключено.",
+      "borrowingDisabled": "Кредитування тимчасово відключено.",
+      "amountTooLowToReturnCollateral": "Занадто мала сума для повернення застави",
+      "amountTooLowToReturnCollateralTooltip": "Сума погашення занадто мала, щоб повернути заставу. Будь ласка, спробуйте ще раз з більшою сумою або погасіть частково (це не поверне вам заставу, але зменшить ваш борг).",
+      "amountTooSmallUnknownMinimumTooltip": "Введена сума погашення занадто мала. Будь ласка, спробуйте ще раз з більшою сумою.",
+      "repaymentUnavailableTooltip": "Погасити кредит поки що неможливо. Будь ласка, зачекайте, поки закінчиться блокування погашення.",
+      "repaymentsHaltedTooltip": "Погашення тимчасово призупинено. Будь ласка, спробуйте пізніше.",
+      "errorGettingQuote": "Виникла помилка при отриманні котирування. Будь ласка, спробуйте ще раз."
+    },
+    "quote": {
+      "collateral": "Загальна сума активів, які будуть забезпечені під заставу вашого кредиту",
+      "debt": "Загальний борг, який ви будете винні, виходячи з нової суми кредиту",
+      "repaymentLock": "Мінімальний термін, протягом якого ви можете погасити кредит",
+      "collateralizationRatio": "Співвідношення вартості застави до суми кредиту",
+      "feesPlusSlippage": "Загальна сума комісій, включаючи комісію L1, прослизання та комісію за ліквідність THORChain"
+    },
+    "yourLoans": {
+      "yourLoans": "Ваші позики",
+      "emptyTitle": "Країна нульових кредитів!",
+      "emptyBody": "Схоже, що у вас немає жодних кредитів на даний момент. Це фінансовий дзен чи просто перерва перед наступною великою кредитною пригодою? У будь-якому випадку, насолоджуйтеся спокоєм!"
+    }
+  },
+  "chart": {
+    "interval": {
+      "5min": "Останні п'ять хвилин",
+      "hour": "Остання година",
+      "day": "Останній день",
+      "week": "Останній тиждень",
+      "month": "Останній місяць",
+      "year": "Останній рік",
+      "all": "За весь час"
+    }
+  },
+  "pools": {
+    "pools": "Пули",
+    "pool": "Пул",
+    "positions": "Позиції",
+    "tvl": "ТВЛ",
+    "volume24h": "Об'єми за 24г",
+    "volume7d": "Об'єми за 7д",
+    "balance": "Баланс",
+    "earnings": "Заробіток",
+    "poolShare": "Частка в пулі",
+    "yourPosition": "Ваша позиція",
+    "poolInformation": "Інформація про пул",
+    "poolsBody": "Забезпечуйте ліквідність і заробляйте комісійні від торгів у цьому пулі.",
+    "availablePools": "Доступні пули",
+    "addLiquidity": "Додати ліквідності",
+    "customSlippageDisabled": "Ми не можемо встановити користувацьке прослизання",
+    "unsafeQuote": "Ця позика має високе прослизання (%{slippagePercentage}%). Будьте обережні.",
+    "removeLiquidity": "Зняти ліквідність",
+    "initialPricesAndPoolShare": "Початкові ціни та частка пулу",
+    "pricePerAsset": "%{from} на %{to}",
+    "symAlert": "Ваші %{from} будуть розподілені 50:50 %{to} та %{from} при внесені в пул.",
+    "symAfterRuneAlert": "Симетричні депозити неможливі після асиметричного депозиту RUNE через те, як працює мережа THOR.",
+    "withdrawTypeNotAvailable": "Цей тип виведення коштів недоступний для цього пулу.",
+    "incompletePositionDepositAlert": "Ця позиція є незавершеною, будь ласка, внесіть відповідну суму в %{asset} щоб завершити цю позицію.",
+    "incompletePositionWithdrawAlert": "Ця позиція є незавершеною, будь ласка, скасуйте позицію, видаливши 100% ліквідності. Ви також можете завершити позицію через \"Додати ліквідність\".",
+    "unsupportedNetworkExplainer": "Ваш гаманець не підключено до %{network}. Будь ласка, підключіть цей ланцюжок або перейдіть на гаманець, який підтримує цю мережу.",
+    "unsupportedNetworksExplainer": "Ваш гаманець не підключено до %{network1} та %{network2}. Будь ласка, підключіть цей ланцюжок або перейдіть на гаманець, який підтримує ці мережі.",
+    "depositsDisabled": "Депозити вимкнено",
+    "shareOfPool": "Частка пулу",
+    "assetDepositAmount": "Сума депозиту %{asset} ",
+    "totalLiquidity": "Загальна ліквідність",
+    "totalVolume": "Загальний обсяг",
+    "fees24h": "Комісії за 24 години",
+    "estimatedTime": "Розрахунковий час",
+    "liquidityValue": "Вартість ліквідності",
+    "selectPair": "Виберіть Пару",
+    "depositAmounts": "Внести суму(и)",
+    "awaitingConfirmation": "Очікуємо підтвердження",
+    "transactionSubmitted": "Транзакцію надіслано",
+    "waitingForConfirmation": "Чекаємо на підтвердження",
+    "totalTokensLocked": "Загальна кількість заблокованих токенів",
+    "chainFee": "%{chain} комісія",
+    "supplying": "Внесення",
+    "withdrawing": "Зняття",
+    "confirmAndDeposit": "Підтвердити та внести депозит",
+    "confirmAndWithdraw": "Підтвердити та зняти",
+    "removeAmounts": "Вилучити суму(и)",
+    "stagedTooltip": "Стадійні пули - це нові пули, які приймають ліквідність, але не нараховують заробіток, поки не стануть доступними",
+    "newPosition": "Нова позиція",
+    "newPositionTooltip": "Це створить нову позицію LP, а не додасть її до вже існуючих.",
+    "notSupported": "Неможливо.",
+    "notSupportedTooltip": "У зв'язку з вашою існуючою позицією по Асиметричній Руні, депозит в цей пул з обома активами неможливий. Будь ласка, зніміть вашу поточну позицію, якщо ви бажаєте створити нову LP з обома активами.",
+    "yourPositions": {
+      "yourPositions": "Ваші позиції",
+      "emptyTitle": "Немає активних позицій",
+      "emptyBody": "Тут з'являться ваші активні позиції пулу ліквідності."
+    },
+    "faq": {
+      "title": "ПОШИРЕНІ ЗАПИТАННЯ",
+      "what": {
+        "title": "Що таке пул ліквідності?",
+        "body": "Пул ліквідності - це децентралізований пул фондів, який містить активи, що використовуються для полегшення торгівлі в мережі блокчейн. Він відіграє важливу роль у децентралізованих фінансах (DeFi), забезпечуючи ліквідність для різних торгових пар."
+      },
+      "how": {
+        "title": "Як працюють пули ліквідності?",
+        "body": "Пули ліквідності працюють за принципом, коли користувачі вносять свої активи в смарт-контракт для створення пулу. Потім ці активи використовуються для забезпечення децентралізованого обміну, що дозволяє користувачам торгувати проти пулу. В обмін на надання ліквідності користувачі отримують частку торгових зборів, що генеруються платформою."
+      },
+      "amm": {
+        "title": "Автоматизовані маркет-мейкери (AMM)",
+        "body": "Багато пулів ліквідності працюють як автоматизовані маркет-мейкери (AMM), використовуючи алгоритми для визначення ціни активів на основі співвідношення токенів у пулі. Це дозволяє здійснювати децентралізовану і безперервну торгівлю без необхідності використання традиційної книги заявок."
+      },
+      "rewards": {
+        "title": "Заробляйте винагороди",
+        "body": "Постачальники ліквідності отримують винагороду у вигляді торгових комісій, а в деяких випадках - додаткові токени управління від платформи. Ці винагороди пропорційні обсягу наданої ліквідності."
+      },
+      "risks": {
+        "title": "Ризики та рекомендації",
+        "body": "Хоча пули ліквідності пропонують можливості для заробітку, важливо усвідомлювати ризики, пов'язані з ними, включаючи непостійні втрати, вразливість смарт-контрактів і волатильність ринку. Користувачі повинні провести ретельне дослідження перед тим, як брати участь у пулах."
+      }
+    }
+  },
+  "warningAcknowledgement": {
+    "understand": "Я розумію.",
+    "attention": "Увага!",
+    "highSlippageDeposit": "Цей депозит має високе прослизання (%{slippagePercentage}%). Дійте з обережністю.",
+    "highSlippageBorrow": "Ця позика має високе прослизання (%{slippagePercentage}%). Дійте з обережністю.",
+    "highSlippageTrade": "На цю торгівлю впливає рух цін (%{slippagePercentage}%). Дійте з обережністю.",
+    "unsafeTrade": "Ця торгівля може бути небезпечною або нижче рекомендованого мінімального розміру, дійте з обережністю.",
+    "customToken": "Будь-хто може створювати токени, в тому числі фейкові, тому слід бути обережним. Деякі токени можуть не працювати з Fast Wallet. Імпортуючи цей токен, ви приймаєте ризики. Цей токен не торгується на основних біржах США і не часто обмінюється на Fast Wallet. Завжди проводьте дослідження перед торгівлею."
+  },
+  "streamingAcknowledgement": {
+    "description": "Це потоковий обмін, і хоча ви отримуєте кращу ціну, він може зайняти до %{estimatedTimeHuman} для завершення."
+  },
+  "customTokenAcknowledgement": {
+    "understand": "Я усвідомлюю ризики"
+  },
+  "watchlist": {
+    "empty": {
+      "title": "Почніть формувати список спостереження",
+      "body": "Скрізь, де ви бачите іконку зірочки, ви можете використовувати її для додавання ресурсів.",
+      "cta": "Дослідіть більше активів"
+    },
+    "title": "Список спостереження"
+  },
+  "explore": {
+    "pools": {
+      "title": "Пули",
+      "body": "Заробляйте комісійні на торгівлі в пулах."
+    },
+    "lending": {
+      "title": "Кредитування",
+      "body": "Позичайте під заставу своїх активів."
+    },
+    "foxEcosystem": {
+      "body": "Ваша інформаційна панель для всього, що стосується FOX."
+    },
+    "tcy": {
+      "title": "TCY",
+      "body": "Стейкайте TCY, заробляйте RUNE."
+    }
+  },
+  "RFOX": {
+    "staking": "Стейкінг rFOX ",
+    "bridge": "Міст",
+    "bridgeFunds": "Перевести кошти",
+    "bridgeSuccess": "Ваші кошти були успішно переведені. Тепер ви можете продовжувати стейкінг.",
+    "stake": "Стейкінг",
+    "unstake": "Зняти з стейкінгу",
+    "claim": "Клейм",
+    "rewards": "Винагороди",
+    "claims": "Клейм",
+    "chainNotSupportedByWallet": "Мережа не підтримується гаманцем",
+    "changeAddress": "Змінити адресу",
+    "sameAddressNotAllowed": "Однакова адреса не допускається",
+    "stakingDetails": "Деталі Стейкінгу",
+    "stakeAmount": "Застейкати активи",
+    "unstakeAmount": "Розстейкати активи",
+    "confirmAndStake": "Підтвердити і Застейкати",
+    "confirmAndUnstake": "Підтвердити і Розстейкати",
+    "confirmAndClaim": "Підтвердити та заклеймити",
+    "shapeShiftFee": "Комісія Fast Wallet",
+    "approvalFee": "Комісія за схвалення",
+    "lockupPeriod": "Період блокування",
+    "shareOfPool": "Частка пулу",
+    "thorchainRewardAddress": "Адреса винагороди THORCHANGE",
+    "rewardAddressHelper": "Саме сюди будуть надсилатися винагороди",
+    "useWalletAddress": "Використовуйте адресу гаманця",
+    "useCustomAddress": "Використовуйте власну адресу",
+    "stakeWarning": "Коли ви вкладаєте свої %{symbol}, будь ласка, пам'ятайте, що період блокування становить %{cooldownPeriod}. Це означає, що якщо ви вирішите зняти свої токени, вам потрібно буде почекати %{cooldownPeriod}, перш ніж ви зможете забрати свої кошти.",
+    "bridgeCta": "Ви вибрали %{assetSymbol} у %{originNetwork}, але для того, щоб застейкати, вам потрібен %{assetSymbol} у %{destinationNetwork}. Ми можемо допомогти вам перевести ваші кошти в %{destinationNetwork}. Бажаєте, щоб ми провели вас через цей процес?",
+    "unstakeWarning": "Перед тим, як ви зможете забрати свій %{symbol}, у вас є період очікування %{cooldownPeriod}. Після закінчення цього часу ви зможете забрати свою не застейкану суму.",
+    "tooltips": {
+      "stakeAmount": "Це сума FOX, яку ви поставите на кін",
+      "unstakeAmount": "Це кількість FOX, яку ви знімете зі стейкінгу",
+      "lockupPeriod": "Саме стільки часу вам доведеться чекати після зняття стейкінгу, щоб забрати свій FOX",
+      "shareOfPool": "Це ваш відсоток від комісії, яку ви заробите.",
+      "unstakePendingCooldown": "Клейм доступний %{cooldownPeriodHuman}",
+      "cooldownComplete": "Час чекання закінчився %{cooldownPeriodHuman}"
+    },
+    "stakeSuccess": "Ви успішно застейкали %{amount} %{symbol}",
+    "stakePending": "Стейкінг %{amount} %{symbol}...",
+    "changeAddressPending": "Зміна адреси винагороди RFOX на %{newAddress}",
+    "changeAddressSuccess": "Змінено адресу винагороди RFOX на %{newAddress}.",
+    "addressUpdated": "Адреса оновлена",
+    "changeRewardAddressPending": "Зміна адреси отримання винагороди...",
+    "changeRewardAddressSuccess": "Ви успішно змінили свою адресу винагороди THORchain.",
+    "unstakePending": "Запит на зняття %{amount} %{symbol}",
+    "unstakeSuccess": "Після закінчення %{cooldownPeriod} ви зможете отримати свої %{amount} %{symbol}",
+    "currentRewardAddress": "Поточна адреса для отримання винагороди",
+    "newRewardAddress": "Нова адреса для отримання винагороди",
+    "rewardCycleExplainer": "Ця інформація буде оновлена для наступного циклу нагородження.",
+    "noPositionTitle": "Немає активної позиції",
+    "noPositionBody": "Ви зможете змінити свою адресу для отримання винагороди тут, як тільки у вас з'явиться активна позиція.",
+    "stakeNow": "Застейкати зараз",
+    "noAddressFound": "Адреса не знайдена",
+    "newAddressInfo": "Ця інформація буде оновлена для наступного циклу нагородження",
+    "confirmAndUpdateAddress": "Підтвердити та оновити адресу",
+    "unstakeFrom": "Відстейкати від r%{assetSymbol}",
+    "claimPending": "Чекаємо на вашу заяву про %{amount} %{symbol}",
+    "claimSuccess": "Ви успішно заклеймили %{amount} %{symbol}.",
+    "claimReceiveAddress": "Адреса отримання ",
+    "noRewardsYet": "Нагород ще немає",
+    "noClaimsAvailable": "Немає коштів для клейму",
+    "errorFetchingClaims": "Виникла помилка при клеймі",
+    "noClaimsAvailableDescription": "Ви не маєте жодних наявних клеймів",
+    "unstakeNow": "Відстейкати і заклеймити FOX",
+    "bridgeAndConfirm": "Перевести & Підтвердити",
+    "noSupportedChains": "Мережа не підтримується",
+    "noSupportedChainsDescription": "Додайте %{chainLabel} або підключіться до гаманця, який його підтримує.",
+    "confirmAndBridge": "Підтвердити & Перевести",
+    "myStakedBalance": "Мій баланс стейкінгу",
+    "myStakedBalanceHelper": "Сума %{symbol}, яку ви застейкали",
+    "pendingRewardsBalance": "Баланс очікуваних винагород",
+    "pendingRewardsBalanceHelper": "Це лише приблизний розрахунок ваших очікуваних винагород, який базується на доходах епохи на сьогоднішній день. Всі розрахунки проводяться в кінці епохи і не можуть бути точно розраховані до кінця місяця",
+    "lifetimeRewards": "Винагороди за весь час",
+    "lifetimeRewardsHelper": "Загальна сума винагород, яку ви заробили, поставивши свої %{symbol} на сьогоднішній день",
+    "timeInPool": "Час в пулі",
+    "timeInPoolHelper": "Час у пулі - найдовший активний депозит у rFOX",
+    "myPosition": "Моя позиція",
+    "positionDetails": "Детальна інформація про позицію",
+    "mySymbolPosition": "Моя %{symbol} Позиція",
+    "faq": {
+      "title": "FAQ",
+      "what": {
+        "title": "Що таке rFOX?",
+        "body": "rFOX - це термін, який використовується для опису переваг і винагород, які ви отримуєте, коли ви стейкаєте свої токени FOX на Arbitrum. Наразі ви блокуєте і розблоковуєте токени  vanilla FOX (на Arbitrum) для стейкінгу."
+      },
+      "why": {
+        "title": "Чому стейкати ваш FOX?",
+        "body": "Стейкінг вашого FOX дозволяє вам регулярно отримувати виплати RUNE зі скарбниці DAO, забезпечуючи постійний потік пасивного доходу в RUNE за епоху. Крім того, частина RUNE, отримана DAO, використовується для купівлі FOX на відкритому ринку і спалювання його, зменшуючи загальну пропозицію. Стейкінг також підтримує узгодження Fast Wallet DAO з екосистемою THORChain, сприяючи їх зростанню та успіху. Процес стейкінгу вимагає мінімального 28-денного періоду виходу з стейкінгу, заохочуючи прихильність і стабільність всередині спільноти."
+      },
+      "stake": {
+        "title": "Як я можу стейкати мої FOX?",
+        "body": "Щоб стейкати свої FOX, ви використовуєте інтерфейс стейкінгу, щоб зафіксувати свої токени FOX в контракті стейкінгу. Вам потрібно буде підписати повідомлення або транзакцію, щоб призначити адресу, на яку будуть виплачуватися ваші винагороди RUNE. Після стейкінгу ви почнете отримувати винагороду RUNE за кожен блок як частину вигоди від стейкінгу."
+      },
+      "unstake": {
+        "title": "Що станеться коли я виведу зі стейкінгу?",
+        "body": "Коли ви вирішите зняти з стейкінгу, існує мінімальний 28-денний період відмови. Протягом цього часу ваш FOX залишається заблокованим, і ви припиняєте отримувати викиди RUNE. Після закінчення періоду зняття з стейкінгу ви можете розблокувати і отримати свої звичайні токени FOX."
+      },
+      "cooldown": {
+        "title": "Як довго триває період зняття з стейкінгу?",
+        "body": "Період очікування для зняття токенів FOX становить 28 днів. Протягом цього часу ваші токени залишаються заблокованими і не можуть бути передані."
+      },
+      "multipleUnstaking": {
+        "title": "Чи можу я мати кілька сум для зняття з стейкінгу?",
+        "body": "Так, ви можете виконати декілька дій зі зняття стейкінгу. Кожна дія зі зняття стейкінгу матиме власний 28-денний період затишшя."
+      },
+      "connect": {
+        "title": "як пов'язані між собою загальна сума зібраних комісій, загальна сума в стейкінгу FOX, пул монет та кількість спалених FOX?",
+        "body": "Комісії, зібрані DAO, переводяться в нативну валюту RUNE. Частина цього RUNE розподіляється серед стейкхолдерів FOX як винагорода, тоді як інша частина використовується для купівлі FOX на відкритому ринку та його спалювання, зменшуючи загальну пропозицію FOX. Загальний обсяг стейкхолдерів FOX впливає на розподіл винагороди за RUNE, оскільки винагорода розподіляється пропорційно на основі обсягу стейкхолдерів FOX. Пул викидів являє собою кількість викидів, доступну для отримання винагороди, а кількість спаленого викидів - це частина викидів, придбана і спалена за рахунок RUNE, отриманої від зборів."
+      }
+    },
+    "totals": "Всього rFOX ",
+    "totalStaked": "Всього %{symbol} Застейкано",
+    "totalStakedHelper": "Загальна сума стейкінгу %{symbol}",
+    "totalFeesCollected": "Загальна сума зібраних комісій (за цю епоху)",
+    "emissionsPool": "%{symbol} Пул емісій (ця епоха)",
+    "emissionsPoolHelper": "Загальна сума винагород для розподілу %{symbol} стейкхолдерів",
+    "foxBurnAmount": "Кількість спалених FOX (Ця епоха)",
+    "pendingDistribution": "Очікує на розподіл",
+    "selectRuneAddress": "Виберіть адресу RUN"
+  },
+  "TCY": {
+    "stake": "Стейкінг",
+    "unstake": "Зняти з стейкінгу",
+    "staking": "Стейкінг TCY",
+    "myPosition": "Моя позиція",
+    "myStakedBalance": "Мій баланс стейкінгу",
+    "myStakedBalanceHelper": "Сума %{symbol}, яку ви застейкали",
+    "myRewardsBalance": "Мій баланс винагород RUNE",
+    "myRewardsBalanceHelper": "Сума винагород за стейкінг RUNE. Автоматично розподіляється на ваш гаманець щодня.",
+    "pendingRewardsBalance": "Баланс очікуваних винагород",
+    "pendingRewardsBalanceHelper": "Це лише приблизний розрахунок ваших очікуваних винагород, який базується на доходах епохи на сьогоднішній день. Всі розрахунки проводяться в кінці епохи і не можуть бути точно розраховані до кінця місяця",
+    "lifetimeRewards": "Довічні нагороди",
+    "lifetimeRewardsHelper": "Загальна сума винагород, яку ви заробили, застейкавши свої %{symbol} на сьогоднішній день",
+    "timeStaked": "Час Стейкінгу",
+    "timeStakedHelper": "Кількість часу, на яку ви застейкали %{symbol}",
+    "stakingReward": "Нагороди Стейкінгу",
+    "claimNow": "У вас була позиція заощаджень/кредитування на Thorchain. Ви можете отримати свій TCY зараз.",
+    "claimsEmpty": {
+      "emptyTitle": "Немає винагород",
+      "emptyBody": "Здається, у вас немає доступних заяв на отримання TCY. Спробувати з іншого гаманця?",
+      "connectWalletBody": "Підключіть свій гаманець, щоб переглянути свої заяви на TCY."
+    },
+    "claimSelect": {
+      "unavailableClaims": "Недоступні вимоги",
+      "notEligible": "Не відповідає вимогам"
+    },
+    "claimStatus": {
+      "pendingTitle": "Позов перебуває на розгляді",
+      "back": "Назад",
+      "pendingSubtitle": "Ми обробляємо вашу заяву на %{amount} TCY",
+      "viewTransaction": "Переглянути транзакцію",
+      "successTitle": "Претензія успішна",
+      "successSubtitle": "Ви успішно подали заявку на отримання %{amount} TCY",
+      "goBack": "Повернутися",
+      "failedTitle": "Щось пішло не так.",
+      "failedSubtitle": "Ваша заявка не пройшла. Будь ласка, спробуйте ще раз."
+    },
+    "claimConfirm": {
+      "dustAmountTooltip": "Для ідентифікації вашої адреси в мережі THOR потрібна невелика кількість %{symbol}",
+      "networkFeeTooltip": "Це комісія %{symbol} за обробку транзакції в блокчейні, це не комісія, яку стягує Fast Wallet",
+      "missingFundsForGasAlert": "Недостатньо %{symbol}, вам потрібно щонайменше %{amount} %{symbol} для завершення транзакції. Ми рекомендуємо надсилати трохи більше коштів для покриття мінливих мережевих комісій.",
+      "confirmTitle": "Підтвердити претензію",
+      "networkFee": "Комісія мережі",
+      "confirmAndClaim": "Претензія та Стейкінг",
+      "notice": "Ви вимагаєте %{amount} TCY. Вона буде автоматично зарахована - зніміть стейк у будь-який момент, щоб отримати її на свій гаманець."
+    },
+    "assetClaimButton": {
+      "claimAction": "Претензія"
+    },
+    "claimAddressInput": {
+      "label": "Адреса претензії",
+      "useWalletAddress": "Використовуйте адресу гаманця",
+      "useCustomAddress": "Використовуйте власну адресу",
+      "helperText": "Саме сюди буде надіслано ваш TCY."
+    },
+    "assetAddressInput": {
+      "label": "Адресс %{symbol}",
+      "helperText": "Це адреса, на яку буде надіслано вашу транзакцію з претензією."
+    },
+    "stakeInput": {
+      "amount": "Сума",
+      "stake": "Стейкінг",
+      "amountPlaceholder": "Введіть суму"
+    },
+    "stakeConfirm": {
+      "confirmTitle": "Підтвердити стейкінг",
+      "confirmAndStake": "Підтвердити та Застейкати"
+    },
+    "unstakeConfirm": {
+      "confirmTitle": "Підтвердити відмову від стейкінгу",
+      "confirmAndUnstake": "Підтвердити та скасувати стейкінг"
+    },
+    "unstakeStatus": {
+      "pendingTitle": "Зняття стейкінгу очікує на розгляд",
+      "pendingSubtitle": "Ми обробляємо вашу заявку на зняття з стейкінгу на %{amount} TCY",
+      "successTitle": "Зняття зі стейкінгу пройшло успішно",
+      "failedTitle": "Щось пішло не так.",
+      "failedSubtitle": "Ви не змогли зробити зняти з стейкінгу. Будь ласка, спробуйте ще раз.",
+      "successSubtitle": "Ви успішно зняли стейкінг  %{amount} TCY",
+      "goBack": "Повернутися"
+    },
+    "stakeStatus": {
+      "pendingTitle": "Стейкінг очікує на розгляд",
+      "pendingSubtitle": "Ми обробляємо ваш стейкінг %{amount} TCY",
+      "successTitle": "Стейкінг успішний",
+      "failedTitle": "Щось пішло не так.",
+      "failedSubtitle": "Ваша стейкінг не вдався. Будь ласка, спробуйте ще раз.",
+      "viewTransaction": "Переглянути транзакцію",
+      "successSubtitle": "Ви успішно застейкали  %{amount} TCY",
+      "goBack": "Повернутися"
+    },
+    "cta": {
+      "title": "THORCHANGE TCY клейм тут!",
+      "hasClaimsTitle": "Ви можете подати заяву на клейм TCY!",
+      "button": "Перевірити претензії"
+    }
+  },
+  "markets": {
+    "recommended": "Рекомендовано",
+    "watchlist": "Мій список спостереження",
+    "marketsBody": "Відкрийте для себе найцікавіші криптовалюти. Відстежуйте лідерів, нові токени, можливості DeFi та багато іншого. Зберігайте, діліться та обмінюйте свої улюблені.",
+    "watchlistEmpty": {
+      "emptyTitle": "Немає активів у списку спостереження",
+      "emptyBody": "Схоже, ви ще не підписали жодного активу. Почніть додавати активи до свого списку спостереження зараз, щоб відстежувати їх!"
+    },
+    "emptyTitle": "Активи не знайдено",
+    "emptyBody": "За поточним фільтром не знайдено активів. Перегляньте більше активів, скоригувавши вибрану мережу.",
+    "emptyBodySwapper": "За поточним фільтром активів не знайдено.",
+    "categories": {
+      "oneClickDefiAssets": {
+        "title": "DeFi-активи в один клік",
+        "filterTitle": "Високоприбуткові токени",
+        "subtitle": "Відкрийте для себе дохідність, яка підходить саме вам! Легко переключайтеся між пулами, сховищами, варіантами кредитування та LSD за допомогою порталів."
+      },
+      "thorchainDefi": {
+        "title": "THORChain DeFi",
+        "subtitle": "Заробляйте нативну прибутковість ваших активів за допомогою THORCHain Savers."
+      },
+      "trending": {
+        "title": "Тренди",
+        "subtitle": "Найбільш переглянуті активи за останні 24 години."
+      },
+      "tradingVolume": {
+        "title": "Обсяг торгів",
+        "subtitle": "Найкращі активи з найбільшим обсягом торгів за останні 24 години."
+      },
+      "marketCap": {
+        "title": "Ринкова капіталізація",
+        "subtitle": "Топ-активи з найвищою ринковою капіталізацією за останні 24 години."
+      },
+      "topMovers": {
+        "title": "Top Movers",
+        "subtitle": "Найкращі активи, які підскочили на %{percentage}% або більше."
+      },
+      "recentlyAdded": {
+        "title": "Нещодавно додано",
+        "subtitle": "Відкрийте для себе нещодавні запуски."
+      }
+    }
+  },
+  "foxPage": {
+    "title": "Інформаційна панель FOX ",
+    "description": "З 2019 року наш токен FOX, що змінює форму, пропонує користувачам постійно зростаючий світ корисності та переваг. Сьогодні наш токен управління ERC-20 дає вам частку в доходах THORChain і дозволяє впливати на майбутнє Fast Wallet шляхом голосування. Робіть ставки, обмінюйте, купуйте, постачайте та керуйте своїми активами FOX тут.",
+    "foxToken": "Токен FOX",
+    "24hrPriceChange": "24-годинна зміна ціни",
+    "rfox": {
+      "whatIs": "Що таке стейкінг rFOX?",
+      "totalSymbolBurn": "Всього %{symbol} Спалили.",
+      "simulateTitle": "Симулятор rFOX",
+      "simulateSubtle": "Змоделюйте прибутковість вашого стейкінгу rFOX",
+      "estimatedRewards": "Орієнтовна винагорода",
+      "depositAmount": "Сума депозиту",
+      "shapeshiftRevenue": "Дохід Fast Wallet",
+      "30days": "30 днів"
+    },
+    "foxFarming": {
+      "title": "Фармінг+ FOX ",
+      "description": "Набридло переносити свій %{rewardAssetSymbol} з ферми на ферму? Просто закладіть свій %{assetSymbol} і заробляйте %{rewardAssetSymbol} назавжди.",
+      "totalClaimableRewards": "Загальна сума винагород, що підлягають клейму",
+      "totalStakingValue": "Загальна вартість стейкінгу",
+      "nextEpoch": "Наступна Епоха"
+    },
+    "governance": {
+      "title": "Управління",
+      "description": "Приєднуйтесь до нас <link>на форумі</link> і сформуйте майбутнє DAO.",
+      "totalVotingPower": "Загальна кількість голосів",
+      "noActiveProposals": "Активних пропозицій немає",
+      "noClosedProposals": "Закриті пропозиції відсутні"
+    }
+  },
+  "chainAdapters": {
+    "errors": {
+      "unsupportedAddress": "Адреса %{address} не підтримується.",
+      "unsupportedChain": "Гаманець не підтримує %{chain}.",
+      "ledgerAppOpenCancelled": "Відкриття додатку « Ledger » скасовано.",
+      "getAddress": "Не вдалося отримати адресу з гаманця.",
+      "getAccount": "Не вдалося отримати обліковий запис: %{pubkey}.",
+      "switchChainUnsupported": "Гаманець не підтримує перемикання ланцюжків.",
+      "switchChainFailed": "Не вдалося переключити мережу гаманця. Спробуйте вручну змінити активну мережу гаманця на %{chain}.",
+      "buildTransaction": "Не вдалося створити транзакцію.",
+      "signTransaction": "Не вдалося підписати транзакцію.",
+      "signAndBroadcastTransaction": "Не вдалося підписати та відправити транзакцію.",
+      "signMessage": "Не вдалося підписати повідомлення.",
+      "broadcastTransaction": "Не вдалося передати транзакцію.",
+      "broadcastTransactionWithMessage": "Не вдалося транслювати транзакцію (%{message}).",
+      "getGasFeeData": "Не вдалося отримати мережеві комісії.",
+      "getFeeData": "Не вдалося оцінити мережеві комісії.",
+      "getPublicKey": "Не вдалося отримати публічний ключ від гаманця.",
+      "getUtxos": "Не вдалося дістати utxos.",
+      "getValidator": "Не вдалося отримати валідатора."
+    }
+  },
+  "actionCenter": {
+    "title": "Сповіщення",
+    "viewTransaction": "Переглянути транзакцію",
+    "viewOrder": "Переглянути замовлення",
+    "cancelOrder": "Скасувати замовлення",
+    "pair": "Пара",
+    "limitPrice": "Лімітна ціна",
+    "expires": "Закінчується",
+    "filled": "Заповнено.",
+    "protocol": "Протокол",
+    "streamingStatus": "Стан передавання",
+    "executionPrice": "Ціна виконання",
+    "status": {
+      "title": "Статус",
+      "open": "Відкрито",
+      "expired": "Скасовано",
+      "cancelled": "Скасовано",
+      "confirmed": "Підтверджено",
+      "failed": "Не вдалося",
+      "pending": "На розгляді",
+      "claimAvailable": "Клейм доступний",
+      "claimed": "Забрано",
+      "unknown": "Невідомо",
+      "initiated": "Ініційовано"
+    },
+    "emptyState": {
+      "title": "Ласкаво просимо до Fast Wallet",
+      "body1": "Це ваш центр дії.",
+      "body2": "Знайдіть поточні транзакції тут.",
+      "startSwapping": "Почніть обмін"
+    },
+    "swap": {
+      "processing": "Ваш обмін %{sellAmountAndSymbol} на %{buyAmountAndSymbol} обробляється.",
+      "complete": "Ваш обмін %{sellAmountAndSymbol} на %{buyAmountAndSymbol} завершено.",
+      "failed": "Ваш обмін %{sellAmountAndSymbol} на %{buyAmountAndSymbol} завершився невдало.",
+      "streaming": "Ваш обмін %{sellAmountAndSymbol} на %{buyAmountAndSymbol} відбувається в потоковому режимі."
+    },
+    "deposit": {
+      "pending": "Ваш депозит у розмірі %{amount} %{symbol} обробляється.",
+      "complete": "Ваш депозит у розмірі %{amount} %{symbol} завершено."
+    },
+    "withdrawal": {
+      "pending": "Ваш запит на виведення %{amount} %{symbol} обробляється.",
+      "complete": "Ваше виведення %{amount} %{symbol} завершено."
+    },
+    "claim": {
+      "pending": "Ваша вимога на суму %{amount} %{symbol} обробляється.",
+      "complete": "Ваша вимога на суму %{amount} %{symbol} виконана."
+    },
+    "bridge": {
+      "processing": "Ваш міст %{sellAmountAndSymbol}.%{sellChainShortName} до %{buyAmountAndSymbol}.%{buyChainShortName} обробляється.",
+      "complete": "Ваш міст від %{sellAmountAndSymbol}.%{sellChainShortName} до %{buyAmountAndSymbol}.%{buyChainShortName} завершено.",
+      "initiated": "Ваш міст %{sellAmountAndSymbol}.%{sellChainShortName} до %{buyAmountAndSymbol}.%{buyChainShortName} було ініційовано.",
+      "failed": "Ваш міст %{sellAmountAndSymbol}.%{sellChainShortName} до %{buyAmountAndSymbol}.%{buyChainShortName} не вдався."
+    },
+    "limitOrder": {
+      "placed": "Обмежити замовлення, розміщене на %{sellAmountAndSymbol} до %{buyAmountAndSymbol}",
+      "complete": "Ваше замовлення на купівлю %{buyAmountAndSymbol} за %{sellAmountAndSymbol} успішно виконано.",
+      "cancelled": "Ваше замовлення на купівлю %{buyAmountAndSymbol} за %{sellAmountAndSymbol} було скасовано.",
+      "expired": "Ваше замовлення на покупку %{buyAmountAndSymbol} за %{sellAmountAndSymbol} закінчився."
+    },
+    "rfox": {
+      "unstakeConfirmed": "Ваше зняття зі стейкінгу%{amount} %{symbol} будуть доступні для клейму у %{cooldownPeriod}.",
+      "unstakeReady": "Ваше зняття зі стейкінгу %{amount} %{symbol} готове для клейму.",
+      "unstakeTxPending": "Ваше зняття зі стейкінгу %{amount} %{symbol} в процесі.",
+      "unstakeTxComplete": "Ваше зняття зі стейкінгу %{amount} %{symbol} готове."
+    },
+    "tcy": {
+      "stakePending": "Ваш cтейкінг %{amount} %{symbol} обробляється...",
+      "unstakePending": "Ваше зняття з стейкінгу %{amount} %{symbol} обробляється...",
+      "stakeComplete": "Ваш стейкінг %{amount} %{symbol} завершено.",
+      "unstakeComplete": "Ваше зняття зі стейкінгу %{amount} %{symbol} завершено.",
+      "claimReady": "Ваша заява на отримання TCY у розмірі %{amount} %{symbol} готова.",
+      "claimTxPending": "Ваша заявка на TCY у розмірі %{amount} %{symbol}   знаходиться на розгляді.",
+      "claimTxComplete": "Ваша заявка на TCY у розмірі %{amount} %{symbol} завершена."
+    },
+    "approve": {
+      "approvalTxPending": "Затвердження %{contractName} для використання %{amountCryptoPrecision} %{symbol}.",
+      "approvalTxComplete": "Затверджено %{contractName} для використання %{amountCryptoPrecision} %{symbol}."
+    },
+    "swapTitle": "%{sellAmount} %{sellSymbol} → %{buyAmount} %{buySymbol}",
+    "limitOrderTitle": "%{sellAmount} %{sellSymbol} → %{buyAmount} %{buySymbol}",
+    "pendingTransactions": "%{count} На розгляді",
+    "orderCancelled": "Замовлення скасовано",
+    "orderExpired": "Термін дії замовлення закінчився"
+  }
+}

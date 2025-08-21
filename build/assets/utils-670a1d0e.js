@@ -1,0 +1,2 @@
+import{ba as n,f}from"./@arbitrum-ea004f9c.js";function u(r,a){for(var o=0;o<a.length;o++){const e=a[o];if(typeof e!="string"&&!Array.isArray(e)){for(const t in e)if(t!=="default"&&!(t in r)){const s=Object.getOwnPropertyDescriptor(e,t);s&&Object.defineProperty(r,t,s.get?s:{enumerable:!0,get:()=>e[t]})}}}return Object.freeze(Object.defineProperty(r,Symbol.toStringTag,{value:"Module"}))}var i=n();const l=f(i),p=u({__proto__:null,default:l},[i]);export{p as u};
+//# sourceMappingURL=utils-670a1d0e.js.map

@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.packages.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src/**/*", "src/**/*.json", "src/**/*.d.ts"],
+  "exclude": ["dist"],
+  "references": [
+    { "path": "../caip" },
+    { "path": "../types" },
+    { "path": "../utils" }
+  ]
+}

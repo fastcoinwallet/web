@@ -1,0 +1,15 @@
+import { generateRelatedAssetIndex } from './generateRelatedAssetIndex/generateRelatedAssetIndex'
+
+const main = async () => {
+  try {
+    await generateRelatedAssetIndex()
+
+    console.info('Related assets data generated')
+    process.exit(0)
+  } catch (err) {
+    console.info(err)
+    process.exit(1)
+  }
+}
+
+main()

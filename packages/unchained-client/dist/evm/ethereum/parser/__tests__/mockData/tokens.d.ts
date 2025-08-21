@@ -1,0 +1,11 @@
+import type { Token } from '../../../../../index';
+export declare const uniV2Token: Token;
+export declare const foxToken: Token;
+export declare const foxyToken: Token;
+export declare const usdcToken: Token;
+export declare const tribeToken: Token;
+export declare const maticToken: Token;
+export declare const usdtToken: Token;
+export declare const kishuToken: Token;
+export declare const uniToken: Token;
+export declare const bondToken: Token;
