@@ -1,0 +1,2 @@
+import{j as m}from"./state-8cd13b27.js";import{al as s}from"./unchained-client-d1cebe7b.js";import"./utils-9381b67c.js";import{a as e}from"./sdk-ce1c3c49.js";import{aL as a,F as c}from"./main-f4418a03.js";const j=({assetIds:r,size:t="md"})=>{const n=e.useMemo(()=>r.map(o=>m.jsx(a,{size:t,assetId:o,showNetworkIcon:o!==s},o)),[r,t]);return m.jsx(c,{children:n})};export{j as P};
+//# sourceMappingURL=PoolIcon-4ecb4a20.js.map

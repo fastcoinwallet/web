@@ -1,0 +1,2 @@
+import{j as r}from"./state-8cd13b27.js";import{a5 as c}from"./main-f4418a03.js";const a=c({displayName:"ViewIcon",path:r.jsxs("g",{fill:"currentColor",children:[r.jsx("path",{d:"M23.432,10.524C20.787,7.614,16.4,4.538,12,4.6,7.6,4.537,3.213,7.615.568,10.524a2.211,2.211,0,0,0,0,2.948C3.182,16.351,7.507,19.4,11.839,19.4h.308c4.347,0,8.671-3.049,11.288-5.929A2.21,2.21,0,0,0,23.432,10.524ZM7.4,12A4.6,4.6,0,1,1,12,16.6,4.6,4.6,0,0,1,7.4,12Z"}),r.jsx("circle",{cx:"12",cy:"12",r:"2"})]})});export{a as V};
+//# sourceMappingURL=View-9eb256e2.js.map
