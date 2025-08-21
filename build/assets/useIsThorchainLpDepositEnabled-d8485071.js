@@ -1,0 +1,2 @@
+import{br as n}from"./unchained-client-f26b0ee7.js";import"./utils-9381b67c.js";import{ga as a,iG as p}from"./main-da93a96f.js";import"./@metamask-fbfc46b2.js";import"./solana-dc80e10b.js";import"./@arbitrum-ea004f9c.js";const P=t=>a({chainId:n,enabled:!!t,select:o=>{if(!t)return;const s=Object.fromEntries(Object.entries(o).filter(([e])=>e.startsWith("PAUSELPDEPOSIT-"))),r=p({assetId:t});return!Object.entries(s).some(([e,i])=>(e.split("PAUSELPDEPOSIT-")[1]??"").replace("-",".")===r&&!!i)}});export{P as u};
+//# sourceMappingURL=useIsThorchainLpDepositEnabled-d8485071.js.map
